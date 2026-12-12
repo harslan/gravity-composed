@@ -1,0 +1,11 @@
+# Keep source digests identical across checkouts.
+* text=auto eol=lf
+
+# Preserve the byte-for-byte CSV evidence emitted by Python's csv writer.
+*.csv -text whitespace=cr-at-eol
+*.jpg binary
+*.png binary
+*.pdf binary
+*.wav binary
+*.mp4 binary
+*.woff2 binary

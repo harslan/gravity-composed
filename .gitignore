@@ -1,0 +1,50 @@
+# Dependencies and builds
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Local settings, credentials and caches
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Browser tests and local experiments
+playwright-report/
+test-results/
+.lab/
+/demo/work/
+/rebuilt/
+/edits/
+/move_solution.json
+/twist_solution.json
+/stress_report.json
+/tolerance_report.json
+*.log
+!three-machines/evidence/search-replay.log
+!three-machines/evidence/review/decoding.log
+!three-machines/evidence/review/render.log
+
+# Packaged releases and local recording takes
+*.zip
+*.tgz
+*.part
+*.raw
+*.f32le
+*.webm
+*.mov
+/*.mp4

@@ -1,0 +1,12 @@
+{
+  "fps": 60,
+  "sampleRate": 48000,
+  "frames": 1350,
+  "teaserInFrame": 206,
+  "cutFrame": 72,
+  "releaseFrame": 318,
+  "questionIn": 106,
+  "questionOut": 278,
+  "endIn": 1233,
+  "creditIn": 1246
+}

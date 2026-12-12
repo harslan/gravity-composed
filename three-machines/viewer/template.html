@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-playing="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none';">
+<title>Three machines. One song. · Synchronized replay</title>
+<style>
+:root{color-scheme:dark;--ink:#080a0f;--ivory:#f0eee5;--muted:#b5b7be;--gold:#efd099;--line:#303138;--play:0%;--panel:#12151a;--gap:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);font:14px/1.36 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ivory);font-variant-numeric:tabular-nums}
+main{max-width:1600px;margin:auto;min-height:100svh;padding:12px clamp(12px,3vw,40px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--gap)}
+header,footer,.controls,.group,.rail,.switch,.row{display:flex;align-items:center}
+header,footer,.controls,.rail{justify-content:space-between;gap:8px}
+header,footer,.transport{width:min(100%,calc((100svh - 232px)*16/9))}
+header{height:46px}
+h1{margin:0;font:normal clamp(23px,2.2vw,36px)/1.04 Baskerville,Georgia,serif;letter-spacing:-.045em}
+em{color:var(--gold)}
+button{appearance:none;color:inherit;border:0;background:none;font:inherit;cursor:pointer;min-width:39px;height:42px;border-radius:24px;display:inline-grid;place-items:center;padding:0 11px;touch-action:manipulation}
+button:hover{background:#252931}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button[aria-pressed=true]{background:#32343a;color:var(--ivory)}
+.switch{border:1px solid var(--line);padding:3px;background:var(--panel);border-radius:28px;color:var(--muted);gap:1px}
+.switch button{height:34px}
+.chamber{position:relative;display:grid;place-items:center;width:min(100%,calc((100svh - 232px)*16/9));aspect-ratio:16/9;overflow:hidden;background:#101218;border:1px solid #25272c;border-radius:12px}
+#stage,#stage canvas{display:block;width:100%!important;height:100%!important}
+#stage{position:absolute;inset:0;cursor:pointer}
+#loading,#error{position:absolute;padding:24px;max-width:480px;color:var(--muted);text-align:center}
+[hidden]{display:none!important}
+.transport{margin-top:0}
+.rail{color:var(--muted);height:30px;gap:16px;margin:0 3px 10px;font:12px/1 Menlo,"SFMono-Regular",Consolas,monospace}
+#now{color:var(--ivory)}
+.track{flex:1;position:relative;display:grid;align-items:center;height:100%}
+.track::before,#ticks{position:absolute;left:6px;right:6px;pointer-events:none}
+.track::before{content:"";height:2px;background:linear-gradient(to right,var(--gold) var(--played),#43454b var(--played));border-radius:10px}
+#ticks{top:4px;height:5px}
+#ticks i{position:absolute;height:100%;border-left:1px solid #a6a6ab85}
+input{appearance:none;position:absolute;width:100%;height:34px;margin:0;background:none;touch-action:none;cursor:pointer}
+input::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #efcb8218}
+input::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--gold)}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#play{background:var(--ivory);color:#080a0f;width:46px;height:46px}
+#play:hover{background:var(--gold)}
+#play svg{fill:currentColor;stroke-width:1}
+[data-playing=true] .triangle,[data-playing=false] .bars{display:none}
+.group{gap:4px}
+.controls{min-height:48px}
+#release{color:var(--gold);margin-left:6px}
+#current{color:var(--muted);position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+.row{gap:12px;color:var(--muted)}
+footer{font-size:12px;color:var(--muted);padding:4px 0}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--ivory)}
+[data-format=vertical] .chamber{aspect-ratio:9/16;width:min(100vw,calc((100svh - 232px)*9/16))}
+[data-format=vertical] header,[data-format=vertical] footer,[data-format=vertical] .transport{width:min(100%,610px)}
+@media(max-width:940px),(max-height:640px){#current,.extra{display:none}}
+@media(max-width:680px){
+ :root{--gap:8px}
+ main{padding:8px 12px max(8px,env(safe-area-inset-bottom))}
+ h1{font-size:20px}
+ .switch button{font-size:13px;min-width:32px;height:35px;padding:0 9px}
+ .controls{gap:2px}
+ .group{gap:0}
+ .group button{padding:0 7px;min-width:34px}
+ .rail{gap:10px;margin:0 1px 6px}
+ .row span{display:none}
+ #release{font-size:12px;margin-left:0;padding:0 4px}
+ header{height:43px}
+ footer{font-size:11px}
+ #play{width:43px;height:43px}
+ [data-format=vertical] .chamber{width:min(100vw,calc((100svh - 206px - env(safe-area-inset-bottom))*9/16));border-radius:7px}
+}
+@media(max-width:370px){h1{font-size:17px}header .switch button{padding:0 7px;font-size:12px}.controls .switch button{padding:0 6px;min-width:28px}}
+@media(max-width:344px){#release{display:none}}
+@media(max-height:540px) and (orientation:landscape){
+ main{padding:2px;gap:2px}
+ footer,header{display:none}
+ .chamber{width:min(100vw,calc((100svh - 93px)*16/9))}
+ .transport{width:min(94%,760px)}
+ .rail{margin:0}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Three machines. <em>One song.</em></h1>
+  <div class="switch" role="group" aria-label="Camera view">
+    <button data-view="film" aria-pressed="true">Film</button>
+    <button data-view="study" aria-pressed="false" title="All three routes at a fixed scale">Routes</button>
+  </div>
+</header>
+<div class="chamber">
+  <div id="stage" role="img" aria-label="Three marbles playing the same tune by gravity. A, B and C are ordered left to right or top to bottom."></div>
+  <span id="loading" role="status">Simulating the three drops…</span>
+  <span id="error" hidden role="alert"></span>
+</div>
+<section class="transport" aria-label="Shared transport">
+  <div class="rail">
+    <output id="now" for="scrub">00.00</output>
+    <div class="track"><div id="ticks"></div><input id="scrub" type="range" min="0" step="1" value="0" aria-label="All three instruments, one frame per step"></div>
+    <span>22.50</span>
+  </div>
+  <div class="controls">
+    <div class="group">
+      <button id="replay" aria-label="Replay" title="Replay from the opening"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8.4 8.4 0 1 1 2 7"/></svg></button>
+      <button id="back" aria-label="Previous strike" title="Previous strike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 5 9 12l9 7Z"/></svg></button>
+      <button id="play" aria-label="Play" title="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="triangle" d="M6 3.5v17l14-8.5Z"/><path class="bars" d="M6 4h3.5v16H6ZM14.5 4H18v16h-3.5Z"/></svg></button>
+      <button id="next" aria-label="Next strike" title="Next strike"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 5l9 7-9 7Z"/></svg></button>
+      <button id="release" title="Jump to release">Release</button>
+    </div>
+    <output id="current">Opening</output>
+    <div class="row" role="group" aria-label="Audio">
+      <span>Listen</span>
+      <div class="switch">
+        <button data-audio="-1" aria-label="All three" aria-pressed="true">Mix</button>
+        <button data-audio="0" title="Original" aria-label="Solo A" aria-pressed="false">A</button>
+        <button data-audio="1" title="Switchbacks" aria-label="Solo B" aria-pressed="false">B</button>
+        <button data-audio="2" title="Coil and crossing" aria-label="Solo C" aria-pressed="false">C</button>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><span>Physics simulation<span class="extra"> &nbsp; · &nbsp; 108 BPM &nbsp; · &nbsp; ← → step one frame</span></span>
+<div class="row"><a href="evidence/front-top.png">Geometry</a><a href="evidence/timing.csv" download>Timings</a><a href="classroom.html">Classroom</a></div></footer>
+</main>
+@@PCM@@
+<script>@@JS@@</script>
+</body>
+</html>

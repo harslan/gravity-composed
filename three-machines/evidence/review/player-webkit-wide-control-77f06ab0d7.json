@@ -1,0 +1,208 @@
+{
+  "engine": "webkit",
+  "fmt": "wide",
+  "codecs": {
+    "avc": "probably",
+    "aac": "probably",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
+  },
+  "passes": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "observations": {
+        "callbacks": 1167,
+        "presented": 1199,
+        "skipped": 182,
+        "largestGap": 2,
+        "last": 22.483333333333334
+      },
+      "muted": false,
+      "volume": 0.7,
+      "rate": 1,
+      "ended": true,
+      "time": 22.5,
+      "duration": 22.5,
+      "elapsed_s": 23.061,
+      "audioTracks": 1,
+      "events": [
+        "metadata",
+        "playing"
+      ],
+      "trace": [
+        {
+          "time": 0.15343933399708476,
+          "frames": 2,
+          "dropped": 0,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 1.3142126790042943,
+          "frames": 2,
+          "dropped": 0,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 2.3150364290094894,
+          "frames": 106,
+          "dropped": 11,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 3.3170729480023504,
+          "frames": 106,
+          "dropped": 11,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 4.319734657000345,
+          "frames": 227,
+          "dropped": 29,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 5.325398291989593,
+          "frames": 227,
+          "dropped": 29,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 6.329056209000831,
+          "frames": 346,
+          "dropped": 47,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 7.3310262769986405,
+          "frames": 346,
+          "dropped": 47,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 8.332687309996537,
+          "frames": 467,
+          "dropped": 66,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 9.334878901993429,
+          "frames": 467,
+          "dropped": 66,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 10.339859525000964,
+          "frames": 586,
+          "dropped": 84,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 11.345613384003695,
+          "frames": 586,
+          "dropped": 84,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 12.347949059002136,
+          "frames": 706,
+          "dropped": 102,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 13.348697795010123,
+          "frames": 706,
+          "dropped": 102,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 14.349940223008145,
+          "frames": 826,
+          "dropped": 122,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 15.352218485994388,
+          "frames": 826,
+          "dropped": 122,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 16.35622696600308,
+          "frames": 946,
+          "dropped": 138,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 17.3584115820063,
+          "frames": 946,
+          "dropped": 138,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 18.36480076099266,
+          "frames": 1066,
+          "dropped": 154,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 19.365528610001164,
+          "frames": 1066,
+          "dropped": 154,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 20.367327002003385,
+          "frames": 1187,
+          "dropped": 170,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 21.3700540849913,
+          "frames": 1187,
+          "dropped": 170,
+          "readyState": 4,
+          "visibility": "visible"
+        },
+        {
+          "time": 22.373134869003835,
+          "frames": 1307,
+          "dropped": 187,
+          "readyState": 4,
+          "visibility": "visible"
+        }
+      ],
+      "totalAtStart": 1,
+      "droppedAtStart": 0,
+      "totalAtEnd": 1307,
+      "droppedAtEnd": 187,
+      "timeUpdates": 91,
+      "monotone": true,
+      "totalFrames": 1306,
+      "droppedFrames": 187
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "sha256": "77f06ab0d769702d5fe571c89428959956a6ffe2d924e1299a9ba27d8d676ecd"
+}

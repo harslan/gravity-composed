@@ -1,0 +1,84 @@
+[
+  {
+    "device": "desktop",
+    "before": {
+      "width": 1360,
+      "height": 880,
+      "buttons": [
+        46,
+        46,
+        0
+      ]
+    },
+    "votes": [
+      {
+        "vote": "Pass",
+        "after": {
+          "width": 1360,
+          "height": 1143,
+          "buttons": [
+            46,
+            46,
+            34
+          ]
+        }
+      },
+      {
+        "vote": "Fail",
+        "after": {
+          "width": 1360,
+          "height": 1143,
+          "buttons": [
+            46,
+            46,
+            34
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "sha256": "06d9f9344649be07df1b4b7a0a86b02c9fc3dba7193efaf5f49d26e9fadef932"
+  },
+  {
+    "device": "phone",
+    "before": {
+      "width": 375,
+      "height": 812,
+      "buttons": [
+        45,
+        45,
+        0
+      ]
+    },
+    "votes": [
+      {
+        "vote": "Pass",
+        "after": {
+          "width": 375,
+          "height": 1367,
+          "buttons": [
+            45,
+            45,
+            34
+          ]
+        }
+      },
+      {
+        "vote": "Fail",
+        "after": {
+          "width": 375,
+          "height": 1367,
+          "buttons": [
+            45,
+            45,
+            34
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "sha256": "06d9f9344649be07df1b4b7a0a86b02c9fc3dba7193efaf5f49d26e9fadef932"
+  }
+]

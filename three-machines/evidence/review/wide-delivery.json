@@ -1,0 +1,69 @@
+{
+  "sha256": "8d6fd30fc4da8d7c70b8a0f75d5392f97234b29676572dbf0eb19cb853012fe7",
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "start_time": "0.000000",
+    "duration": "22.500000",
+    "nb_frames": "1350"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_time": "0.000000",
+    "duration": "22.500000",
+    "nb_frames": "1056"
+  },
+  "verified_video_timestamps": 1350,
+  "sound": {
+    "peak_dbfs": -4.246041465233042,
+    "oversampled_4x_peak_dbfs": -4.246013940524625,
+    "rms_dbfs": -20.207706899756644,
+    "correlation": 0.9996193398976071,
+    "mono_relative_power_db": -0.0008272460308810824,
+    "decoded_samples": 1080320,
+    "analyzed_samples": 1080000,
+    "reconstruction_error": 9.946999482857849e-08,
+    "events": 28,
+    "max_abs_lag_samples": 0,
+    "max_interstem_rounding_samples": 1,
+    "first_and_last_lag_mono_samples": [
+      0,
+      0
+    ],
+    "lowest_correlation": 0.9995046128786566,
+    "last_half_second_peak_dbfs": -132.4955730758371,
+    "method": "L, R and mono signed transient correlation of decoded AAC vs source PCM. 1.7 kHz high pass, 3 ms before to 25 ms after onset. Search radius 12 ms. Measures codec lag relative to known attacks. AAC pre-echo is possible."
+  },
+  "image": {
+    "decoded_frames": 1350,
+    "inspected_size": [
+      1280,
+      720
+    ],
+    "teaser_and_take_disk_probes": 3312,
+    "min_sphere_diameter_px": 7.936023740948323,
+    "min_lane_edge_gap_px": 66.22839951180796,
+    "weakest_disk": {
+      "frame": 662,
+      "machine": "A",
+      "peak_neutral": 249
+    },
+    "min_disk_luma_range": 49.190799999999996,
+    "glints_checked": 84,
+    "smallest_red_increase": 43.9731818181818,
+    "max_glint_latency_ms": 13.333333333374497,
+    "method": "Measured RGB at projected sphere disks, plus the change in mean red in a 22–87 mm annulus around each projected strike between the adjacent frames bracketing contact. Pixel checks complement visual review."
+  }
+}

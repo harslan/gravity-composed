@@ -1,0 +1,55 @@
+{
+  "engine": "webkit",
+  "fmt": "wide",
+  "codecs": {
+    "avc": "probably",
+    "aac": "probably",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
+  },
+  "passes": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "muted": false,
+      "volume": 0.7,
+      "rate": 1,
+      "ended": true,
+      "time": 22.5,
+      "duration": 22.5,
+      "elapsed_s": 23.504,
+      "audioTracks": 1,
+      "events": [
+        "metadata",
+        "waiting",
+        "playing"
+      ],
+      "timeUpdates": 91,
+      "monotone": true,
+      "totalFrames": 1311,
+      "droppedFrames": 5
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "muted": true,
+      "volume": 0.7,
+      "rate": 1,
+      "ended": true,
+      "time": 22.5,
+      "duration": 22.5,
+      "elapsed_s": 22.715,
+      "audioTracks": 1,
+      "events": [
+        "metadata",
+        "waiting",
+        "playing"
+      ],
+      "timeUpdates": 92,
+      "monotone": true,
+      "totalFrames": 1327,
+      "droppedFrames": 4
+    }
+  ],
+  "errors": [],
+  "external": []
+}

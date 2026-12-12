@@ -1,0 +1,257 @@
+trial,mm,degrees,A,B,C,joint_success,max_note_spread_ms
+1,0.1,0.01,pass,pass,pass,True,5.9551713860219735
+2,0.1,0.01,pass,pass,pass,True,9.318821976853187
+3,0.1,0.01,pass,pass,pass,True,6.921071787274968
+4,0.1,0.01,pass,pass,pass,True,1.7256899099304945
+5,0.1,0.01,Entry off grid,pass,pass,False,
+6,0.1,0.01,pass,pass,pass,True,3.7393581572189305
+7,0.1,0.01,pass,pass,pass,True,4.356511189178569
+8,0.1,0.01,pass,pass,pass,True,4.995084512401604
+9,0.1,0.01,pass,pass,pass,True,3.9748354877335856
+10,0.1,0.01,pass,pass,pass,True,6.742770737037773
+11,0.1,0.01,pass,pass,pass,True,1.9868578640327428
+12,0.1,0.01,pass,pass,pass,True,3.395715583378589
+13,0.1,0.01,pass,pass,pass,True,4.823453716253923
+14,0.1,0.01,pass,pass,pass,True,5.08587635548885
+15,0.1,0.01,pass,pass,pass,True,7.51427548028083
+16,0.1,0.01,pass,pass,pass,True,3.9616710225640617
+17,0.1,0.01,pass,pass,pass,True,4.29233004027374
+18,0.1,0.01,pass,pass,pass,True,6.292189702733708
+19,0.1,0.01,pass,pass,pass,True,6.99212511156766
+20,0.1,0.01,pass,pass,pass,True,9.028670221859159
+21,0.1,0.01,pass,pass,pass,True,2.77217199338331
+22,0.1,0.01,pass,pass,pass,True,7.868021757897026
+23,0.1,0.01,pass,pass,pass,True,4.328037240675542
+24,0.1,0.01,pass,pass,pass,True,3.610114151499033
+25,0.1,0.01,Entry off grid,pass,pass,False,
+26,0.1,0.01,pass,pass,pass,True,3.2155998143608144
+27,0.1,0.01,pass,pass,pass,True,4.489189096021917
+28,0.1,0.01,pass,pass,pass,True,3.609587956362681
+29,0.1,0.01,pass,pass,pass,True,2.332376632061539
+30,0.1,0.01,pass,pass,pass,True,3.8099045511330587
+31,0.1,0.01,pass,pass,pass,True,2.451118919744033
+32,0.1,0.01,pass,pass,pass,True,4.0568780214478295
+33,0.1,0.01,pass,pass,pass,True,6.236378025572975
+34,0.1,0.01,pass,pass,Catch failed: fell below all solids,False,
+35,0.1,0.01,pass,pass,pass,True,6.646298327458666
+36,0.1,0.01,Entry off grid,pass,pass,False,
+37,0.1,0.01,pass,pass,pass,True,7.15101453771716
+38,0.1,0.01,pass,pass,pass,True,8.8332742312911
+39,0.1,0.01,pass,pass,pass,True,3.2851049490316697
+40,0.1,0.01,pass,pass,pass,True,6.728399159610987
+41,0.1,0.01,pass,pass,pass,True,5.5483526418438345
+42,0.1,0.01,pass,pass,pass,True,3.908397855997947
+43,0.1,0.01,pass,pass,pass,True,11.298960601850538
+44,0.1,0.01,pass,pass,pass,True,4.945223136495258
+45,0.1,0.01,pass,pass,pass,True,3.984169445041985
+46,0.1,0.01,pass,pass,pass,True,4.481592708829751
+47,0.1,0.01,pass,pass,pass,True,2.794886013004927
+48,0.1,0.01,pass,pass,pass,True,2.440763242809396
+49,0.1,0.01,pass,pass,Catch failed: fell below all solids,False,
+50,0.1,0.01,pass,pass,pass,True,9.35429693790013
+51,0.1,0.01,pass,pass,pass,True,6.937930294341754
+52,0.1,0.01,pass,pass,pass,True,6.4971385391086045
+53,0.1,0.01,pass,pass,pass,True,7.215063633417174
+54,0.1,0.01,pass,pass,pass,True,7.649986997847691
+55,0.1,0.01,pass,pass,pass,True,4.360787261685317
+56,0.1,0.01,pass,pass,pass,True,2.1016122151795713
+57,0.1,0.01,pass,pass,pass,True,7.574728210757442
+58,0.1,0.01,pass,pass,pass,True,2.9242075465365502
+59,0.1,0.01,pass,pass,pass,True,3.537167661525231
+60,0.1,0.01,pass,pass,pass,True,4.06591384248145
+61,0.1,0.01,pass,pass,pass,True,1.6997226077233307
+62,0.1,0.01,pass,pass,pass,True,7.4954832737095245
+63,0.1,0.01,pass,pass,pass,True,7.4292330811562834
+64,0.1,0.01,pass,pass,pass,True,4.24396781094849
+65,0.1,0.01,pass,pass,pass,True,4.866547968310542
+66,0.1,0.01,pass,pass,pass,True,9.311967134173926
+67,0.1,0.01,pass,pass,pass,True,5.048720598912482
+68,0.1,0.01,pass,pass,pass,True,3.0366957521543725
+69,0.1,0.01,pass,pass,pass,True,5.774794905560654
+70,0.1,0.01,pass,pass,pass,True,1.876518100184299
+71,0.1,0.01,Entry off grid,pass,pass,False,
+72,0.1,0.01,pass,pass,pass,True,7.572089254797021
+73,0.1,0.01,pass,pass,pass,True,6.258016373983821
+74,0.1,0.01,pass,pass,pass,True,5.036680969626062
+75,0.1,0.01,pass,pass,pass,True,3.0694693462400835
+76,0.1,0.01,pass,pass,pass,True,6.712589755014875
+77,0.1,0.01,pass,pass,pass,True,4.202680323841079
+78,0.1,0.01,pass,pass,pass,True,2.470276138204497
+79,0.1,0.01,pass,pass,pass,True,6.142315619392491
+80,0.1,0.01,pass,pass,pass,True,3.0706605761743333
+81,0.1,0.01,pass,pass,pass,True,3.377664204705866
+82,0.1,0.01,pass,pass,pass,True,7.4804675752080385
+83,0.1,0.01,pass,pass,pass,True,2.6044992294558256
+84,0.1,0.01,pass,pass,pass,True,6.666715426316472
+85,0.1,0.01,pass,pass,pass,True,5.710536076946937
+86,0.1,0.01,pass,pass,pass,True,1.6803420234854372
+87,0.1,0.01,pass,pass,pass,True,5.406628015498072
+88,0.1,0.01,pass,pass,pass,True,4.4556900046313075
+89,0.1,0.01,pass,pass,pass,True,3.2354225078154997
+90,0.1,0.01,pass,pass,pass,True,8.465257572623841
+91,0.1,0.01,pass,pass,pass,True,6.882128403363552
+92,0.1,0.01,pass,pass,pass,True,3.016886253964124
+93,0.1,0.01,pass,pass,pass,True,7.924203128522933
+94,0.1,0.01,pass,pass,pass,True,3.2186917597183395
+95,0.1,0.01,pass,pass,pass,True,2.735155009078838
+96,0.1,0.01,pass,pass,pass,True,4.89843255909328
+97,0.1,0.01,pass,pass,pass,True,6.473335364699295
+98,0.1,0.01,pass,pass,pass,True,4.266998668484234
+99,0.1,0.01,pass,pass,pass,True,2.2174861045503036
+100,0.1,0.01,pass,pass,pass,True,3.697728272188172
+101,0.1,0.01,pass,pass,pass,True,5.1146624198938895
+102,0.1,0.01,pass,pass,pass,True,3.8670204515476314
+103,0.1,0.01,pass,pass,pass,True,3.700241000458959
+104,0.1,0.01,pass,pass,pass,True,3.1198372771061855
+105,0.1,0.01,pass,pass,pass,True,5.158183096147795
+106,0.1,0.01,pass,pass,pass,True,3.4573914456998978
+107,0.1,0.01,pass,pass,pass,True,2.5417476117031157
+108,0.1,0.01,Entry off grid,pass,pass,False,
+109,0.1,0.01,Entry off grid,pass,pass,False,
+110,0.1,0.01,pass,pass,pass,True,4.363930133408189
+111,0.1,0.01,pass,pass,pass,True,5.302232548244135
+112,0.1,0.01,pass,pass,pass,True,3.4249543063014087
+113,0.1,0.01,pass,pass,pass,True,4.542132334096394
+114,0.1,0.01,pass,pass,pass,True,5.575189304186878
+115,0.1,0.01,pass,pass,pass,True,2.861385332277422
+116,0.1,0.01,pass,pass,pass,True,4.877555893735064
+117,0.1,0.01,pass,pass,pass,True,5.710623808758086
+118,0.1,0.01,pass,pass,pass,True,4.193608517454095
+119,0.1,0.01,Entry off grid,pass,pass,False,
+120,0.1,0.01,pass,pass,pass,True,1.28083382974431
+121,0.1,0.01,pass,pass,pass,True,5.282170752765936
+122,0.1,0.01,pass,pass,pass,True,5.003625789395727
+123,0.1,0.01,pass,pass,pass,True,8.624036637465693
+124,0.1,0.01,pass,pass,pass,True,5.336006711495145
+125,0.1,0.01,pass,pass,pass,True,4.97792553285592
+126,0.1,0.01,pass,pass,pass,True,2.078633922456774
+127,0.1,0.01,pass,pass,pass,True,7.099403645982605
+128,0.1,0.01,pass,pass,pass,True,5.119299387152054
+1,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+2,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+3,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+4,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 18,pass,False,
+5,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+6,0.5,0.05,Entry off grid,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+7,0.5,0.05,pass,Catch failed: fell below all solids,Catch failed: repeat hit on bar 10,False,
+8,0.5,0.05,Absolute time off grid at event 22,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+9,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+10,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+11,0.5,0.05,Catch failed: fell below all solids,Catch failed: insufficient clearance for entry or roll,Catch failed: fell below all solids,False,
+12,0.5,0.05,pass,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+13,0.5,0.05,Catch failed: repeat hit on bar 22,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+14,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,pass,False,
+15,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+16,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+17,0.5,0.05,Catch failed: repeat hit on bar 13,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+18,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+19,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+20,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+21,0.5,0.05,Catch failed: repeat hit on bar 16,pass,Catch failed: fell below all solids,False,
+22,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+23,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+24,0.5,0.05,Catch failed: fell below all solids,"Catch failed: cup wall, underside or rim contact",Catch failed: fell below all solids,False,
+25,0.5,0.05,Absolute time off grid at event 15,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+26,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+27,0.5,0.05,pass,pass,Catch failed: fell below all solids,False,
+28,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+29,0.5,0.05,pass,pass,Catch failed: fell below all solids,False,
+30,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+31,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,pass,False,
+32,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+33,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+34,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+35,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+36,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+37,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+38,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+39,0.5,0.05,Catch failed: fell below all solids,Entry off grid,Catch failed: fell below all solids,False,
+40,0.5,0.05,Catch failed: insufficient clearance for entry or roll,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+41,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+42,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 24,pass,False,
+43,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+44,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+45,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+46,0.5,0.05,pass,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+47,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 24,Catch failed: fell below all solids,False,
+48,0.5,0.05,Catch failed: fell below all solids,pass,pass,False,
+49,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+50,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,"Catch failed: cup wall, underside or rim contact",False,
+51,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+52,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+53,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+54,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: repeat hit on bar 15,False,
+55,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+56,0.5,0.05,Catch failed: insufficient clearance for entry or roll,Absolute time off grid at event 18,Catch failed: fell below all solids,False,
+57,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+58,0.5,0.05,pass,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+59,0.5,0.05,Catch failed: fell below all solids,pass,pass,False,
+60,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+61,0.5,0.05,Absolute time off grid at event 10,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+62,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+63,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+64,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+65,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+66,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+67,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+68,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,pass,False,
+69,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+70,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+71,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+72,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+73,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Entry off grid,False,
+74,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 15,Catch failed: fell below all solids,False,
+75,0.5,0.05,"Catch failed: cup wall, underside or rim contact",Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+76,0.5,0.05,Catch failed: fell below all solids,Catch failed: repeat hit on bar 11,Catch failed: fell below all solids,False,
+77,0.5,0.05,pass,Catch failed: fell below all solids,pass,False,
+78,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+79,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+80,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,pass,False,
+81,0.5,0.05,Catch failed: fell below all solids,Catch failed: insufficient clearance for entry or roll,Catch failed: fell below all solids,False,
+82,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+83,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+84,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+85,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+86,0.5,0.05,Entry off grid,Entry off grid,Catch failed: fell below all solids,False,
+87,0.5,0.05,Catch failed: fell below all solids,Relative time off grid at event 15,Catch failed: fell below all solids,False,
+88,0.5,0.05,Catch failed: fell below all solids,pass,Entry off grid,False,
+89,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+90,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+91,0.5,0.05,"Catch failed: cup wall, underside or rim contact",Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+92,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+93,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+94,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+95,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+96,0.5,0.05,pass,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+97,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+98,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+99,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+100,0.5,0.05,Entry off grid,Catch failed: fell below all solids,Catch failed: insufficient clearance for entry or roll,False,
+101,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+102,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 16,Catch failed: fell below all solids,False,
+103,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+104,0.5,0.05,Catch failed: fell below all solids,Absolute time off grid at event 17,"Catch failed: cup wall, underside or rim contact",False,
+105,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+106,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+107,0.5,0.05,Catch failed: fell below all solids,pass,Absolute time off grid at event 18,False,
+108,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+109,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+110,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+111,0.5,0.05,Catch failed: fell below all solids,Catch failed: repeat hit on bar 24,Catch failed: fell below all solids,False,
+112,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+113,0.5,0.05,Entry off grid,Catch failed: fell below all solids,Entry off grid,False,
+114,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+115,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+116,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+117,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+118,0.5,0.05,Relative time off grid at event 20,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+119,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+120,0.5,0.05,Catch failed: fell below all solids,pass,Catch failed: fell below all solids,False,
+121,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+122,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+123,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+124,0.5,0.05,Absolute time off grid at event 17,Catch failed: fell below all solids,"Catch failed: cup wall, underside or rim contact",False,
+125,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+126,0.5,0.05,Catch failed: fell below all solids,Relative time off grid at event 14,Catch failed: fell below all solids,False,
+127,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,
+128,0.5,0.05,Catch failed: fell below all solids,Catch failed: fell below all solids,Catch failed: fell below all solids,False,

@@ -1,0 +1,94 @@
+Verified protocol 2026-12-12T11:23:03Z 96c8ba4c0ae6f81fba9544c3960784bf7a6b4f09524d2804cd05773c2cf72367
+B {'exact_match': True, 'height_correction_iterations': [[0.0, 0.0005052065523099003], [-0.00026589818542626335, -0.00014502628468981982], [-0.00020659292776491832, -8.449676514032944e-09], [-0.00020658947225723698, 1.4921397450962104e-13]], 'largest_bar_coordinate_or_axis_difference': 0.0}
+C {'exact_match': True, 'height_correction_iterations': [[0.0, 0.0005036754365281837], [-0.00026509233501483356, 1.496434284220527e-05], [-0.00027320946727815736, 8.770566495286403e-10], [-0.0002732099430492741, -3.552713678800501e-15]], 'largest_bar_coordinate_or_axis_difference': 0.0}
+A 25/25 plus pad, retained. 2.7842374797107086e-11 ms RMS, 9.606002206276475 m drop, 1.7763568394002505e-14 s vs Decimal.
+B 25/25 plus pad, retained. 1.7279079729367858e-11 ms RMS, 9.606002206276623 m drop, 2.842170943040401e-14 s vs Decimal.
+C 25/25 plus pad, retained. 1.9258897717746414e-11 ms RMS, 9.60600220627647 m drop, 3.730349362740526e-14 s vs Decimal.
+Measured {'max_spread_ms': 8.704148513061227e-11, 'at_note': 22, 'name': 'E5', 'tied_notes': [22], 'within_1ms': True} Independent {'max_spread_ms': 6.927791673660977e-11, 'at_note': 21, 'name': 'F5', 'tied_notes': [21, 22], 'within_1ms': True}
+Normalized residuals {'AB': 0.43464, 'AC': 0.433055, 'BC': 0.460123}
+REJECTED · first winding family, mounting trial 5 of 40 · seed 214 -12.995639866455022 -12.995639866415942 {'max_contact_time_difference_s': 3.907985046680551e-14, 'max_contact_position_difference_m': 2.310865153026203e-13, 'max_velocity_difference_m_s': 1.763402655018569e-13, 'max_rest_position_difference_m': 2.4452958889146267e-13}
+test_archived_clearance_false_positive (test_experiment.Experiment.test_archived_clearance_false_positive) ... ok
+test_audio_clock_and_delayed_control (test_experiment.Experiment.test_audio_clock_and_delayed_control) ... ok
+test_early_trial_five (test_experiment.Experiment.test_early_trial_five) ... ok
+test_frozen_holdout (test_experiment.Experiment.test_frozen_holdout) ... ok
+test_rebuild_selected (test_experiment.Experiment.test_rebuild_selected) ... ok
+test_reject_wider_cup_and_different_velocity (test_experiment.Experiment.test_reject_wider_cup_and_different_velocity) ... ok
+test_release_stock_and_catches (test_experiment.Experiment.test_release_stock_and_catches) ... ok
+test_time_table_and_mistimed_control (test_experiment.Experiment.test_time_table_and_mistimed_control) ... ok
+test_transformed_duplicate_is_detected (test_experiment.Experiment.test_transformed_duplicate_is_detected) ... ok
+test_wrong_claim_does_not_change_trajectory (test_experiment.Experiment.test_wrong_claim_does_not_change_trajectory) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.699s
+
+OK
+TAP version 13
+# Subtest: A starts from rest and discovers all contacts
+ok 1 - A starts from rest and discovers all contacts
+  ---
+  duration_ms: 23.547587
+  type: 'test'
+  ...
+# Subtest: A scrubs in arbitrary order with no resets or changed statics
+ok 2 - A scrubs in arbitrary order with no resets or changed statics
+  ---
+  duration_ms: 28.251175
+  type: 'test'
+  ...
+# Subtest: A stays on the pad after landing
+ok 3 - A stays on the pad after landing
+  ---
+  duration_ms: 3.534708
+  type: 'test'
+  ...
+# Subtest: B starts from rest and discovers all contacts
+ok 4 - B starts from rest and discovers all contacts
+  ---
+  duration_ms: 11.092446
+  type: 'test'
+  ...
+# Subtest: B scrubs in arbitrary order with no resets or changed statics
+ok 5 - B scrubs in arbitrary order with no resets or changed statics
+  ---
+  duration_ms: 23.917068
+  type: 'test'
+  ...
+# Subtest: B stays on the pad after landing
+ok 6 - B stays on the pad after landing
+  ---
+  duration_ms: 2.200134
+  type: 'test'
+  ...
+# Subtest: C starts from rest and discovers all contacts
+ok 7 - C starts from rest and discovers all contacts
+  ---
+  duration_ms: 3.767551
+  type: 'test'
+  ...
+# Subtest: C scrubs in arbitrary order with no resets or changed statics
+ok 8 - C scrubs in arbitrary order with no resets or changed statics
+  ---
+  duration_ms: 12.413808
+  type: 'test'
+  ...
+# Subtest: C stays on the pad after landing
+ok 9 - C stays on the pad after landing
+  ---
+  duration_ms: 2.349394
+  type: 'test'
+  ...
+# Subtest: a displaced initial velocity is rejected before playback
+ok 10 - a displaced initial velocity is rejected before playback
+  ---
+  duration_ms: 6.16769
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1797.119449

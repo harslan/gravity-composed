@@ -1,0 +1,17 @@
+{
+  "method": "Highest peak above 50 Hz in a 120 ms Hann window starting 6 ms after the earliest sample in each trio. Quadratic interpolation in log magnitude. Decode AAC to mono for each MP4. Compare each recovered MIDI number with the score. Short windows include other tails, the impact transient and room response.",
+  "sha256": {
+    "wide": "8d6fd30fc4da8d7c70b8a0f75d5392f97234b29676572dbf0eb19cb853012fe7",
+    "vertical": "b5b60c366dd4b36ce0b989ecf71c8f02f4266d52bebad6c7c7fe1aa045a64999"
+  },
+  "groups": 28,
+  "pitch_checks": 140,
+  "max_estimated_abs_cents": {
+    "A": 0.8789503957403473,
+    "B": 1.4309973854565416,
+    "C": 0.7983172465276323,
+    "wide": 0.4522938238991913,
+    "vertical": 0.4522938238991913
+  },
+  "all_nearest_midi_match": true
+}

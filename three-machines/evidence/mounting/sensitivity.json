@@ -1,0 +1,101 @@
+{
+  "seed": 20261212,
+  "results": [
+    {
+      "case": "fine_holdout",
+      "trials": 128,
+      "mm": 0.1,
+      "deg": 0.01,
+      "individually_passed": {
+        "A": 121,
+        "B": 128,
+        "C": 126
+      },
+      "all_pass": 119,
+      "within_1ms": 0,
+      "joint_only_spread_ms": {
+        "min": 1.28083382974431,
+        "median": 4.542132334096394,
+        "p95": 8.644960396848232,
+        "max": 11.298960601850538
+      }
+    },
+    {
+      "case": "translation_only",
+      "trials": 128,
+      "mm": 0.1,
+      "deg": 0.0,
+      "individually_passed": {
+        "A": 128,
+        "B": 128,
+        "C": 128
+      },
+      "all_pass": 128,
+      "within_1ms": 41,
+      "joint_only_spread_ms": {
+        "min": 0.2901099883025893,
+        "median": 1.3088729842252178,
+        "p95": 2.831590976148268,
+        "max": 3.666382158531434
+      }
+    },
+    {
+      "case": "tilt_only",
+      "trials": 128,
+      "mm": 0.0,
+      "deg": 0.01,
+      "individually_passed": {
+        "A": 121,
+        "B": 128,
+        "C": 126
+      },
+      "all_pass": 119,
+      "within_1ms": 0,
+      "joint_only_spread_ms": {
+        "min": 1.5007068053130013,
+        "median": 4.4490067063467365,
+        "p95": 7.896252372461451,
+        "max": 10.007119528600228
+      }
+    },
+    {
+      "case": "one_fifth",
+      "trials": 128,
+      "mm": 0.02,
+      "deg": 0.002,
+      "individually_passed": {
+        "A": 128,
+        "B": 128,
+        "C": 128
+      },
+      "all_pass": 128,
+      "within_1ms": 69,
+      "joint_only_spread_ms": {
+        "min": 0.2566121043265923,
+        "median": 0.9763034119201208,
+        "p95": 1.8385341586768074,
+        "max": 2.420949857217636
+      }
+    },
+    {
+      "case": "one_tenth",
+      "trials": 128,
+      "mm": 0.01,
+      "deg": 0.001,
+      "individually_passed": {
+        "A": 128,
+        "B": 128,
+        "C": 128
+      },
+      "all_pass": 128,
+      "within_1ms": 126,
+      "joint_only_spread_ms": {
+        "min": 0.12833399030931503,
+        "median": 0.4881404443963788,
+        "p95": 0.9189642455517342,
+        "max": 1.210921815401278
+      }
+    }
+  ],
+  "status": "Exploratory. Reuses the same holdout errors with individual components zeroed or rescaled. The cup is fixed. Conditional spread summaries include only trials with all three passing."
+}

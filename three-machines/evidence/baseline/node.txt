@@ -1,0 +1,72 @@
+2026-12-12T11:21:59Z
+$ npm test
+
+> gravity-composed@2.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+TAP version 13
+# Subtest: overview separates all 25 centers and keeps the release and cup on screen
+ok 1 - overview separates all 25 centers and keeps the release and cup on screen
+  ---
+  duration_ms: 30.806473
+  type: 'test'
+  ...
+# Subtest: follow keeps a sightline to the nominal marble at 60 Hz
+ok 2 - follow keeps a sightline to the nominal marble at 60 Hz
+  ---
+  duration_ms: 1008.405234
+  type: 'test'
+  ...
+# Subtest: only CCD callbacks start sound, even with frame stalls or an editorial cut
+ok 3 - only CCD callbacks start sound, even with frame stalls or an editorial cut
+  ---
+  duration_ms: 262.262174
+  type: 'test'
+  ...
+# Subtest: the presentation honors the pad impact and analytic rollout between irregular renders
+ok 4 - the presentation honors the pad impact and analytic rollout between irregular renders
+  ---
+  duration_ms: 107.14873
+  type: 'test'
+  ...
+# Subtest: RK4 at both step sizes and a variable rendering cadence reproduce the Python and Decimal-audited solution
+ok 5 - RK4 at both step sizes and a variable rendering cadence reproduce the Python and Decimal-audited solution
+  ---
+  duration_ms: 311.358642
+  type: 'test'
+  ...
+# Subtest: all eight milestone geometries reproduce the original failures, including the edge of 25
+ok 6 - all eight milestone geometries reproduce the original failures, including the edge of 25
+  ---
+  duration_ms: 273.934155
+  type: 'test'
+  ...
+# Subtest: CCD includes grazing roots, edges, corners and intervening bars
+ok 7 - CCD includes grazing roots, edges, corners and intervening bars
+  ---
+  duration_ms: 9.766649
+  type: 'test'
+  ...
+# Subtest: the two locked repairs reproduce the Python example geometries and trajectories
+ok 8 - the two locked repairs reproduce the Python example geometries and trajectories
+  ---
+  duration_ms: 549.464262
+  type: 'test'
+  ...
+# Subtest: 150 Python stress cases preserve the edit and recover all 25 notes plus the cup
+ok 9 - 150 Python stress cases preserve the edit and recover all 25 notes plus the cup
+  ---
+  duration_ms: 15486.674959
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18030.000123
+exit 0
+2026-12-12T11:22:19Z

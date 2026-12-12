@@ -1,0 +1,51 @@
+{
+  "sample_rate": 48000,
+  "duration_s": 22.5,
+  "pan": [
+    -0.32,
+    0.0,
+    0.32
+  ],
+  "stereo_matrix": [
+    [
+      0.28691400900131453,
+      0.16968047191679045
+    ],
+    [
+      0.23570226039551587,
+      0.2357022603955158
+    ],
+    [
+      0.16968047191679045,
+      0.28691400900131453
+    ]
+  ],
+  "common_gain": 2.154522526724031,
+  "room": "Position-dependent synthetic diffuse decay. No direct-sound delay.",
+  "mapping_samples_per_video_frame": 800,
+  "mix": {
+    "peak_dbfs": -4.2404451828412295,
+    "oversampled_4x_peak_dbfs": -4.240417658132812,
+    "rms_dbfs": -20.205271655911012,
+    "correlation": 0.9996168498815066,
+    "mono_relative_power_db": -0.0008327024739146634
+  },
+  "solos": {
+    "A": {
+      "peak_dbfs": -1.05605651937035,
+      "oversampled_4x_peak_dbfs": -1.0560289946619323,
+      "rms_dbfs": -17.045600515163887
+    },
+    "B": {
+      "peak_dbfs": -1.0121998671017454,
+      "oversampled_4x_peak_dbfs": -1.012172342393328,
+      "rms_dbfs": -16.823136139275462
+    },
+    "C": {
+      "peak_dbfs": -1.0772915282557334,
+      "oversampled_4x_peak_dbfs": -1.0772640035473162,
+      "rms_dbfs": -17.032786407350567
+    }
+  },
+  "max_solo_reconstruction_error": 9.946999482857849e-08
+}

@@ -1,0 +1,319 @@
+{
+  "project": "GRAVITY, COMPOSED",
+  "author": "Astra",
+  "clock": "UTC",
+  "scope": "Engineering work in this workspace. The optimizer's reproducible candidate numbers are local to learning_log.json. Laboratory runs, probes and tests are separate and do not increment that counter.",
+  "entries": [
+    {
+      "timestamp": "2026-12-12T04:28:19Z",
+      "stage": "Score and workspace",
+      "entry": "I started in an empty directory and counted the supplied durations. At exactly 108 BPM the 25th attack is 23 beats after the first. The remaining 1.5 beats put the catch at 24.5 beats, or 13.6111111111 s after the first attack. I will keep the drop from rest before note 1 separate from the score clock. Python 3.11, NumPy, SciPy and mpmath are available here."
+    },
+    {
+      "timestamp": "2026-12-12T04:29:58Z",
+      "stage": "Vertical trial",
+      "entry": "I tried the vertical vacuum recurrence s_next = g T − 0.78 s for a 0.35 s release. It gives only 0.263 m/s downward at bar 3 and the wrong sign at 8, 14 and 21 (1.744, 2.454 and 2.503 m/s upward). A flat descending staircase would be struck on the wrong side or be hit again. I will allow inclined faces above the ball and use horizontal travel for separation. At 0.015 m radius and 7850 kg/m³ the sphere mass is 0.1109767605 kg. A constant Cd of 0.47 with air at 1.225 kg/m³ gives quadratic acceleration coefficient 0.00183359873 per metre."
+    },
+    {
+      "timestamp": "2026-12-12T04:31:06Z",
+      "stage": "First three-dimensional design probe",
+      "entry": "I parameterized each outgoing velocity by its horizontal projection and one of two roots of |u − 0.11 v| = 0.89 |v|. This follows from the normal impulse law and restricts what the geometry can achieve. A vacuum probe with 0.49 m nominal chords, a 36° turn, 2 m/s short hops and a 0.33 s lead-in fit in a roughly 1.59 by 1.51 m horizontal footprint. The product of linearized flight and impact maps had a large norm (about 451 at the cup, using SI coordinates). I will investigate sensitivity before committing the design."
+    },
+    {
+      "timestamp": "2026-12-12T04:32:29Z",
+      "stage": "Stability screen",
+      "entry": "In a lab script I screened 24,000 four-parameter vacuum paths. The best maximum position-map norm in my filtered set was about 162. I then separated the first pickup from the later pickups and let the two-beat and 0.75-beat chords vary. Eight batches of 4,000 analytic samples reached about 59 on the same position metric. Short hops after a long drop favor lower horizontal speeds than the initial pickup. These are approximate design screens, not forward machine attempts or evidence of a working solution."
+    },
+    {
+      "timestamp": "2026-12-12T04:37:14Z",
+      "stage": "Integrator and contact probes",
+      "entry": "I implemented classical RK4 with constant horizontal heading in free flight, plus swept-sphere CCD in each bar frame. A first informal test began already penetrated and was rejected. In a corrected grazing-edge probe both endpoint distances exceeded 15.05 mm, yet the first collision occurred at fraction 0.307147699 of a 0.5 ms step. I chose a gold shell with a yielding, perfectly plastic pad. A no-slip impulse transfers momentum to rotation, then a resisting moment and air drag stop the rolling sphere. This idealization is explicit and needs a friction and wall-clearance check."
+    },
+    {
+      "timestamp": "2026-12-12T04:38:15Z",
+      "stage": "First optimizer replay",
+      "entry": "The steady-interval vacuum guess struck G4 once and fell below the machine. I used simultaneous multiple-shooting updates for all incoming velocities, rebuilding static bar positions by summing the free-flight displacements. The first full RK4/CCD run took 27 layouts through zero shooting defect. Attempt 7 reached 11 playing faces with 15.163 ms RMSE. Attempt 14 hit all 25 but drifted and clipped the cup. Attempt 16 reached 23, then fell out. Attempt 17 got the notes within tolerance but the catch was off the grid. Attempt 18 first passed the primary timing and catch checks. I kept iterating for centered impacts. These results still need independent verification."
+    },
+    {
+      "timestamp": "2026-12-12T04:39:25Z",
+      "stage": "Independent method selection",
+      "entry": "I benchmarked a 39-digit Taylor expansion of the three velocity components. A fresh 10th-order series every 0.5 ms projected to roughly 16 s per audit on this machine. I will reuse a higher-order local series over short windows, checking substeps and bounding each swept region independently. This also avoids sharing the production cubic root code or consulting its event list."
+    },
+    {
+      "timestamp": "2026-12-12T04:41:14Z",
+      "stage": "Blind high-precision replay",
+      "entry": "I implemented a separate 40-digit Decimal audit from the release and solids only. It computes velocity and speed Taylor coefficients, bounds entire swept regions, isolates monotone face contacts and rejects unresolved edges. It recomputes the inelastic pad impulse and integrates the stop in speed space by Simpson quadrature. The first successful audit used 27,881 subintervals. Against the RK4 trajectory, maximum discrepancies over all 26 contacts were 1.60e−14 s and 2.29e−13 m. This is numerical agreement within the stated model, not a prediction of workshop tolerances."
+    },
+    {
+      "timestamp": "2026-12-12T04:45:56Z",
+      "stage": "Edit stress tests and a failed twist axis",
+      "entry": "A first 8° length-axis twist at 11 moved the measured impact time by 0.04996 ms. A translation (0.085, 0.045, −0.060) m at 14 needed three adjusted upstream bars. I then swept alternating ±10° and ∓12° edits across all IDs. Four negative length-axis twists (5, 9, 11, 23) cancelled enough horizontal travel to hit the same bar twice. Changing only downstream bars cannot undo a repeat before the next beat. The width axis preserved more crosswise separation and passed all 50 primary replays. I will default to it while allowing an explicit world axis. A common (0.05, 0.03, −0.04) m move passed 25/25. A seeded 0.115 m sweep using random.Random(526) failed at 2, 5 and 12."
+    },
+    {
+      "timestamp": "2026-12-12T04:48:40Z",
+      "stage": "Recovering the three failed moves",
+      "entry": "I tested adding Newton iterations and seeding different upstream angles. Bar 5 still missed its center by over 3 mm. At 12 the centered solution left only about 0.145 m/s horizontal speed and hit 12 again. I extended the search to other points inside the locked face. For 2, I inverted each trial flight and searched for a zero of the launch's distance from the restitution sphere. The original release stayed fixed in all three retests. The 2, 5 and 12 primary replays then passed. The tightest face margin was 0.802 mm at 2. I started a separate 100-layout audit using half steps and the Decimal engine."
+    },
+    {
+      "timestamp": "2026-12-12T04:51:07Z",
+      "stage": "Replayable milestones",
+      "entry": "I selected eight snapshots by outcomes of the full candidate runs. Their IDs are 1, 3, 7, 10, 14, 16, 17 and 27. Reloading their geometry reproduced the saved contacts, timings and termination causes. The first exact count of the late catch at attempt 17 was +14.419342 ms. A separate serial solve produced the identical base machine. With just the raw width-axis twist at 11 the ball missed 12. With the raw move at 14 it missed 14. This gives useful unrepaired controls for the two regression tests."
+    },
+    {
+      "timestamp": "2026-12-12T04:53:47Z",
+      "stage": "Rounding and catch refinement",
+      "entry": "The initial 100-layout stress audit passed. A separate NumPy check then exposed last-bit overshoots of the literal restitution inequality on four base bars. The largest was 8.88e−16 m/s. I changed scalar impulse rounding to bound multiply/add and fused-product evaluations from above, and check the decimal export as well. I also tested and adopted a 60 mm clear cup depth. At 160 mm the marble crossed the rim about 25.9 ms before the pad. The shallower cup puts both the rim crossing and pad within the requested timing tolerance and still holds the ball two diameters deep. These changes require another independent sweep and fresh exports."
+    },
+    {
+      "timestamp": "2026-12-12T04:58:38Z",
+      "stage": "Full verification, chaining and sound",
+      "entry": "The revised 50 width-axis TWIST and 50 XYZ MOVE cases all passed both RK4 step sizes and the independent Decimal replay. Maximum absolute note error was 0.220995 ms, maximum reference time difference 6.22e−14 s, and the largest move correction needed four earlier bars. The rest release follows a move of bar 1 only. Some last-bar twists needed a wider pad. I also saved a twist at 11, reloaded it, moved 14, and verified the saved result. I synthesized a stereo listening copy inside the collision callback using the beam length, contact point and impulse. FFT estimates found all 25 fundamentals within 0.008 cents. The first nonzero sample was at 0.320020833 s. The acoustic decay and panning are illustrative."
+    },
+    {
+      "timestamp": "2026-12-12T05:09:27Z",
+      "stage": "Manufacturing perturbation probes",
+      "entry": "I recorded all eight replay paths for an inspection view. Its 10 ms display samples retained the collision instants, with at most 0.124 mm interpolation difference from the full states. Browser tests covered selection, orbit, sound synchronization, playback and the final roll. I also disabled repairs and perturbed the first design. All 130 isolated release, center or tilt changes passed the primary checks. Simultaneously perturbing all centers and the release by up to 0.1 mm per coordinate, plus 0.01° about both in-plane axes, only passed 29 of 40 trials with seed 214. At 0.5 mm and 0.05° just 1 of 40 passed. The edge misses suggest I should investigate the accumulated sensitivity to angle errors."
+    },
+    {
+      "timestamp": "2026-12-12T05:15:45Z",
+      "stage": "Sensitivity-driven redesign",
+      "entry": "I propagated a linearized covariance of position and velocity through each flight and oblique impact, using the uniform error scales from the small combined-error probe. The old layout's predicted worst cross-width scatter was 32.4 mm. I screened new chord lengths, fit groups of constant turns, and rounded the geometric preferences for portability. Shortening the opening chords lost the difficult upward move at 5, so I retained the original opening through bar 5. The resulting design predicted 10.7 mm worst scatter. It passed 40/40 simultaneous small perturbations, 5/40 at five times those tolerances, and the 100 primary edit replays. Its price is a larger footprint. I am replacing the constant-25° design. From here on the learning log refers to a fresh optimization of this revised design. The earlier attempt descriptions in the journal refer to my first design."
+    },
+    {
+      "timestamp": "2026-12-12T05:24:37Z",
+      "stage": "Revised optimizer and the definition of success",
+      "entry": "I reran the simultaneous solve on the revised turn schedule. I caught a grading bug during a spot check. Attempt 18 landed on the pad 10.639 ms early, but the marble center had crossed the rim plane 18.528 ms early. The old summary would have called this clean. I added entry, interval and phase checks to the history, cross-checked every clean label against the physical verifier, and replayed the search. Attempt 19 is the first clean layout, also independently verified. I saved attempts 1, 3, 5, 10, 16, 17, 19 and 27. The first one fell past bar 2. Number 5 went 51.968 ms late at bar 8. Number 16 reached 24 playing faces then clipped the edge of 25. Number 17 played all 25 on the grid but landed 14.057 ms late. By attempt 27 the largest shooting defect was zero in binary64. The new scoring left the final geometry and sound byte-identical."
+    },
+    {
+      "timestamp": "2026-12-12T05:24:37Z",
+      "stage": "Independent checks on the revised design",
+      "entry": "A clean rerun with Python optimizations enabled reproduced the 27 summaries and all eight snapshots. All 24 regression tests passed, including new probes for early cup entry and a tiny hidden boost in the reported velocity vector. Using all component permutations, NumPy dot, ordinary sums and math.fsum gave 450 strict rebound comparisons. The worst post-impact normal speed was 1.55e−15 m/s below its ceiling. The largest numerical change to a tangential velocity was 3.56e−15 m/s. Switching my independent 40-digit Taylor solver from order 18 to 24 and halving its maximum expansion window left all contact times, positions and velocities unchanged at binary64 output precision. Its largest contact time difference from the primary integrator was 1.78e−14 s."
+    },
+    {
+      "timestamp": "2026-12-12T05:24:37Z",
+      "stage": "Edit controls and the final sweep",
+      "entry": "With only the rotated bar 11 in place the ball missed 12. The 8° TWIST repair left 1 through 10 untouched and recovered the next 14 notes. A 15 cm MOVE of 14 by (+0.10, +0.05, +0.10) m broke the uncorrected path at 14. Re-aiming 11, 12 and 13 let the ball strike that exact translated bar with its original orientation. Both repairs passed the catch and independent tests. I also audited all 100 edits of the revised machine at 0.5 and 0.25 ms and with Decimal. All 50 twists and 50 moves passed. The worst note error was 0.221 ms, and the smallest remaining playing-face margin was 0.802 mm on a move of 2. Some twists on 25 needed a larger cup, up to 0.3131 m inner radius. The 80 no-repair mounting-error tests again returned 40/40 at the tighter settings and only 5/40 at the looser ones."
+    },
+    {
+      "timestamp": "2026-12-12T05:26:46Z",
+      "stage": "How the pickups and the cup work",
+      "entry": "The numerical solution really uses the undersides. The ball is moving upward at 2.239, 2.441 and 2.433 m/s at bars 8, 14 and 21, respectively. Each playing-face normal points downward. The short 0.25-beat flights do not require adding speed. The golden cup has 60 mm of clear depth. The center passes its mouth at 13.923225109 s, 7.886 ms before the target. The yielding pad takes the normal impact at 13.931111111 s. The remaining motion is a 52.176 mm roll with a lower bound of 84.922 mm on side clearance. The ball stops at 14.317009555 s. Those times include the initial 320 ms fall."
+    },
+    {
+      "timestamp": "2026-12-12T05:26:46Z",
+      "stage": "Audible and visual inspection",
+      "entry": "I rerendered the 48 kHz stereo file from 25 physical callbacks. A windowed FFT around each attack located all 25 expected fundamentals within 0.00733 cents. The first nonzero sample is at 0.320020833 s. The inspection view carries measured positions from eight complete attempt replays and four edit controls and repairs. I changed the default camera when separated bars appeared to overlap. Tests in Chromium covered playback, seek, mute, half speed, orbit, zoom, all 12 recordings, the final stop and widths of 320 to 1500 pixels. Measured interpolation errors stayed under 0.124 mm against the full integration samples. Only the final unedited replay has sound. This display is for inspection and does not participate in the solve."
+    },
+    {
+      "timestamp": "2026-12-12T05:28:09Z",
+      "stage": "Expanded stress audit and reproducibility",
+      "entry": "For an additional check I chose 25 signed 15° twists and 25 independent XYZ moves, with each coordinate sampled within ±105 mm using seed 10825. All 50 primary replays passed. I then ran the half-step and Decimal checks on all 50 and included the cases in --stress. This brings the revised design to 150/150 independently audited edits. Every stress case starts from the same original design. I compared every input with the generator in solve_machine.py. The largest note error was 0.329174 ms. A +15° twist at 25 required increasing the inner cup radius to 0.431353 m. A separate full rebuild matched solution.json, learning_log.json and gravity_composed.wav byte for byte. The optimizer count remains 27 and excludes replays, edits and exploratory designs."
+    }
+  ],
+  "timestamp_note": "UTC timestamps mark when I wrote each note. A single work session can produce several notes at the same instant.",
+  "model_notes": [
+    {
+      "topic": "Flight",
+      "assumption": "I used still air and a constant drag coefficient of 0.47. The coefficient in a real flow can vary with Reynolds number. The sphere is released from rest with zero spin.",
+      "reference": "NASA Glenn Research Center, Drag of a Sphere",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-of-a-sphere/"
+    },
+    {
+      "topic": "Bar tuning",
+      "assumption": "At constant thickness and material I used the length that gives the desired fundamental for a uniform free-free beam. Length therefore varies as one over the square root of frequency. Brass modulus and density are design assumptions. Mounts and vibration do not alter the rigid contact geometry.",
+      "reference": "D. A. Russell, Penn State, Flexural Vibration of a Rectangular Bar",
+      "url": "https://www.acs.psu.edu/drussell/Demos/Flexural-Bar/flexural.html"
+    },
+    {
+      "topic": "Modal sound",
+      "assumption": "I used the first bending root of cos(beta) cosh(beta) = 1 for tuning. I synthesized the ring at each measured strike from the bar dimensions, impulse and point, with illustrative decay, modal weights and stereo panning. This does not calibrate an actual instrument.",
+      "reference": "planex2d, Tuning a marimba bar, free bar comparison",
+      "url": "https://planex2d.org/docs/examples/marimba-bar-tuning.html"
+    },
+    {
+      "topic": "Catch",
+      "assumption": "The gold cup contains a yielding liner. I modeled a perfectly plastic normal impulse, limited static friction and a passive resisting moment for rolling. Real pad compliance needs testing."
+    },
+    {
+      "topic": "Numerical scope",
+      "assumption": "The primary swept collision tests solve for finite solid contacts on the cubic RK4 position interpolant to floating-point precision. The flight with drag is a numerical solution. The 40-digit independent trajectory uses its own Taylor expansions and surface brackets. All outcomes describe this simulation."
+    },
+    {
+      "topic": "Repairs",
+      "assumption": "TWIST locks the surface point used as the pivot. The new physical contact can shift slightly. MOVE fixes center and orientation. Bar 1 has no upstream reflector, so translating it also translates the stationary release. Other moves keep the release fixed. The allowed cup can be repositioned and widened. A failed search raises Infeasible. No solver can reach arbitrary targets outside a passive trajectory."
+    }
+  ],
+  "final_measurements": {
+    "optimizer_attempts": 27,
+    "first_clean_attempt": 19,
+    "milestone_ids": [
+      1,
+      3,
+      5,
+      10,
+      16,
+      17,
+      19,
+      27
+    ],
+    "nominal": {
+      "notes_hit": 25,
+      "timing_rmse_ms": 2.7842374797107086e-11,
+      "max_abs_error_ms": 4.796163466380676e-11,
+      "max_interval_error_ms": 1.0436096431476471e-11,
+      "drop_height_m": 9.606002206276475,
+      "flight_to_pad_s": 13.931111111111152,
+      "music_duration_s": 13.611111111111152,
+      "entry_error_ms": -7.886002245912849,
+      "pad_error_ms": 4.085620730620576e-11,
+      "min_edge_margin_m": 0.04249999999979263,
+      "min_incident_normal_speed_m_s": 1.5742704175869657,
+      "rk4_steps": 27880,
+      "cup_caught": true,
+      "settled_at_s": 14.317009554812179,
+      "cup_clearance_m": 0.08492228771546581,
+      "energy_J": {
+        "gravity": 10.457881889779344,
+        "airborne_drag": 0.12363341097239394,
+        "bar_impacts": 8.495054991192513,
+        "pad_impact": 1.833512842596068,
+        "rolling": 0.005680645018369776,
+        "max_impact_law_residual": 6.8833827526759706e-15
+      },
+      "bar_pairs_checked": 300,
+      "min_bar_separating_gap_m": 0.1811539543093789,
+      "half_step": {
+        "max_contact_time_difference_s": 2.842170943040401e-14,
+        "max_contact_position_difference_m": 1.5481832180455998e-13,
+        "max_velocity_difference_m_s": 1.5752147971774626e-13,
+        "max_rest_position_difference_m": 8.116028363727766e-14
+      },
+      "independent": {
+        "method": "40-digit Decimal Taylor order 18",
+        "substeps": 27881,
+        "timing_rmse_ms": 1.9499878318093033e-11,
+        "max_contact_time_difference_s": 1.7763568394002505e-14,
+        "max_contact_position_difference_m": 1.9555126734163826e-13,
+        "max_velocity_difference_m_s": 8.203054252396157e-14,
+        "max_rest_position_difference_m": 2.037114057639248e-13
+      }
+    },
+    "example_edits": [
+      {
+        "label": "Twist 11 by 8° · Unrepaired",
+        "termination": {
+          "reason": "fell below all solids",
+          "time_s": 6.759951196769457,
+          "position": [
+            -1.7491245989598794,
+            -10.12528911088222,
+            2.4644152386373617
+          ]
+        },
+        "notes_hit": 11,
+        "timing_rmse_ms": 0.014714727660763116,
+        "failure_cause": "missed bar 12 — fell below all solids"
+      },
+      {
+        "label": "Twist 11 by 8° · Repaired",
+        "termination": {
+          "reason": "settled",
+          "time_s": 14.317008050011998,
+          "position": [
+            -0.028665172477680897,
+            -9.568752903456861,
+            3.1900336244820666
+          ]
+        },
+        "notes_hit": 25,
+        "timing_rmse_ms": 0.009760646108603055,
+        "failure_cause": null
+      },
+      {
+        "label": "Move 14 by 15 cm · Unrepaired",
+        "termination": {
+          "reason": "fell below all solids",
+          "time_s": 8.714666666666691,
+          "position": [
+            -2.086113089964022,
+            -10.095012147050756,
+            0.8559632399845333
+          ]
+        },
+        "notes_hit": 13,
+        "timing_rmse_ms": 1.0407529507412138e-11,
+        "failure_cause": "missed bar 14 — fell below all solids"
+      },
+      {
+        "label": "Move 14 by 15 cm · Repaired",
+        "termination": {
+          "reason": "settled",
+          "time_s": 14.317007989869339,
+          "position": [
+            0.2792203411842527,
+            -9.595704713106917,
+            2.942654866205183
+          ]
+        },
+        "notes_hit": 25,
+        "timing_rmse_ms": 3.581198828984663e-11,
+        "failure_cause": null
+      }
+    ],
+    "stress_tests": {
+      "TWIST": {
+        "audited": 75,
+        "passed": 75,
+        "max_abs_error_ms": 0.32917390608810937,
+        "max_time_difference_s": 7.887024366937112e-13,
+        "min_face_margin_m": 0.04189626685360814,
+        "min_cup_clearance_m": 0.035107996488490806,
+        "max_cup_inner_radius_m": 0.43135307809423035,
+        "max_changed_upstream_bars": 0
+      },
+      "MOVE": {
+        "audited": 75,
+        "passed": 75,
+        "max_abs_error_ms": 4.465983138857155e-09,
+        "max_time_difference_s": 6.217248937900877e-14,
+        "min_face_margin_m": 0.0008016691917957161,
+        "min_cup_clearance_m": 0.07402908133085762,
+        "max_cup_inner_radius_m": 0.13,
+        "max_changed_upstream_bars": 4
+      },
+      "ALL": {
+        "audited": 150,
+        "passed": 150,
+        "max_abs_error_ms": 0.32917390608810937,
+        "max_time_difference_s": 7.887024366937112e-13,
+        "min_face_margin_m": 0.0008016691917957161,
+        "min_cup_clearance_m": 0.035107996488490806,
+        "max_cup_inner_radius_m": 0.43135307809423035,
+        "max_changed_upstream_bars": 4
+      }
+    },
+    "unrepaired_tolerances": [
+      {
+        "seed": 214,
+        "max_position_error_per_axis_mm": 0.1,
+        "max_tilt_per_axis_deg": 0.01,
+        "passed": 40,
+        "total": 40
+      },
+      {
+        "seed": 214,
+        "max_position_error_per_axis_mm": 0.5,
+        "max_tilt_per_axis_deg": 0.05,
+        "passed": 5,
+        "total": 40
+      }
+    ]
+  },
+  "sha256": {
+    "solve_machine.py": "1d1154ee26b2c60deaa9e55a32c00167e81b7ba46fa37790708783904aabb7a7",
+    "solution.json": "123666ae6c6b893f6d483954f645cb45f328433ec563745ea9ba4fc136fc201e",
+    "learning_log.json": "8d1b017deb7cbb17e6fb42a6f6d7b53fabcb4a182db45095ceb8834794cc0a8e",
+    "gravity_composed.wav": "cf97fe3c5232f67a94b06816d0bd3408b33a8dd0fc6035e9ef0e1d9ce16b77e4",
+    "inspect_machine.html": "af7a5d038d4744c3f78327cab4c97e62a82952f1ec186632367b12b7b16abb1b"
+  }
+}

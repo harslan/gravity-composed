@@ -1,0 +1,738 @@
+[
+  {
+    "seed": 214,
+    "max_position_error_per_axis_mm": 0.1,
+    "max_tilt_per_axis_deg": 0.01,
+    "passed": 35,
+    "trials": [
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 0.8853363869958469,
+        "max_abs_error_ms": 1.8726598372982295,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.9582772038746261,
+        "max_abs_error_ms": 3.5893571352065834,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.756253093525141,
+        "max_abs_error_ms": 3.7508278691689156,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 0.6893265598340881,
+        "max_abs_error_ms": 1.7734531657129793,
+        "failure_cause": null
+      },
+      {
+        "passed": false,
+        "rejection": "Entry off grid",
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.5289578231440009,
+        "max_abs_error_ms": 4.195213883059878,
+        "failure_cause": "cup entry off grid by -12.995640 ms"
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.9349344151790258,
+        "max_abs_error_ms": 4.196045711310603,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.9057872599278904,
+        "max_abs_error_ms": 6.008121598936711,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.284337588355599,
+        "max_abs_error_ms": 2.4908335718194508,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.6381211625411896,
+        "max_abs_error_ms": 3.072877135156915,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.070489925973169,
+        "max_abs_error_ms": 1.6165702523078807,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.2863698685812186,
+        "max_abs_error_ms": 2.452802960907441,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.2158731318260256,
+        "max_abs_error_ms": 2.839418546514594,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.6555655807345047,
+        "max_abs_error_ms": 5.979715612616232,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 3.259640563182717,
+        "max_abs_error_ms": 6.102069602212268,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.9124774703128458,
+        "max_abs_error_ms": 4.020045647287418,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.380215228981779,
+        "max_abs_error_ms": 3.0408048649128716,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 3.739482488536963,
+        "max_abs_error_ms": 7.957706283511001,
+        "failure_cause": null
+      },
+      {
+        "passed": false,
+        "rejection": "Entry off grid",
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.12872059199015,
+        "max_abs_error_ms": 3.9875371600430753,
+        "failure_cause": "cup entry off grid by -12.606284 ms"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 21,
+        "on_beat_prefix": 21,
+        "timing_rmse_ms": 4.9513129139928305,
+        "max_abs_error_ms": 9.940253459079784,
+        "failure_cause": "struck the edge of bar 22 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.3567787057857346,
+        "max_abs_error_ms": 5.085446353941592,
+        "failure_cause": null
+      },
+      {
+        "passed": false,
+        "rejection": "Entry off grid",
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.7306646177868539,
+        "max_abs_error_ms": 4.793769246616009,
+        "failure_cause": "cup entry off grid by -13.695981 ms"
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.7851610481953641,
+        "max_abs_error_ms": 3.4729490179596922,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.2362399281501248,
+        "max_abs_error_ms": 2.2929926643762144,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 0.8679548012094481,
+        "max_abs_error_ms": 2.3571707921288265,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 0.4349538486009274,
+        "max_abs_error_ms": 0.8656416628802788,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.753281779092414,
+        "max_abs_error_ms": 5.8836779767137415,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.957251565363296,
+        "max_abs_error_ms": 3.902224757082351,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.4599140961496404,
+        "max_abs_error_ms": 2.940963490582149,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 4.042347226447983,
+        "max_abs_error_ms": 6.784561631253183,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.4843696767354495,
+        "max_abs_error_ms": 5.339100757916881,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.889484932108438,
+        "max_abs_error_ms": 4.951747603486822,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 4.011934894492273,
+        "max_abs_error_ms": 7.658546276646305,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 4.7808080654664025,
+        "max_abs_error_ms": 7.754300594456254,
+        "failure_cause": null
+      },
+      {
+        "passed": false,
+        "rejection": "Entry off grid",
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 6.4878715566391,
+        "max_abs_error_ms": 11.306425653071273,
+        "failure_cause": "cup entry off grid by -14.602084 ms"
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 0.5063488976144144,
+        "max_abs_error_ms": 1.4263910794856116,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.5218838991415673,
+        "max_abs_error_ms": 5.026233517558154,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.8572016871266643,
+        "max_abs_error_ms": 3.6008376864113956,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.4241213842898977,
+        "max_abs_error_ms": 3.3239264824374004,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.229326101740178,
+        "max_abs_error_ms": 3.747929501992431,
+        "failure_cause": null
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 1.3314155249608148,
+        "max_abs_error_ms": 2.9628963176424605,
+        "failure_cause": null
+      }
+    ]
+  },
+  {
+    "seed": 214,
+    "max_position_error_per_axis_mm": 0.5,
+    "max_tilt_per_axis_deg": 0.05,
+    "passed": 1,
+    "trials": [
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 5.109802694573793,
+        "max_abs_error_ms": 9.439816378733035,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 1.7419474079098705,
+        "max_abs_error_ms": 3.910257089912328,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 1.7853360115037689,
+        "max_abs_error_ms": 4.892188787626317,
+        "failure_cause": "struck the edge of bar 10 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 19,
+        "on_beat_prefix": 19,
+        "timing_rmse_ms": 2.4437742215733036,
+        "max_abs_error_ms": 4.1016342545630025,
+        "failure_cause": "struck the edge of bar 20 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 18,
+        "on_beat_prefix": 18,
+        "timing_rmse_ms": 1.7297494130303717,
+        "max_abs_error_ms": 3.4463980304080266,
+        "failure_cause": "struck the edge of bar 19 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 1.3839195631011487,
+        "max_abs_error_ms": 3.1309238914074555,
+        "failure_cause": "missed bar 14 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: repeat hit on bar 13",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 3.8608637290229764,
+        "max_abs_error_ms": 8.734411329531788,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — repeat hit on bar 13"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 4.502122218289961,
+        "max_abs_error_ms": 9.120582757131679,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 3.6119169549533243,
+        "max_abs_error_ms": 7.6560785792132435,
+        "failure_cause": "missed bar 13 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Entry off grid",
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 5.363513808402354,
+        "max_abs_error_ms": 8.081828148124082,
+        "failure_cause": "cup entry off grid by -16.860095 ms"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 8,
+        "on_beat_prefix": 8,
+        "timing_rmse_ms": 1.9647391390597961,
+        "max_abs_error_ms": 5.278970959143425,
+        "failure_cause": "struck the edge of bar 9 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 8,
+        "on_beat_prefix": 8,
+        "timing_rmse_ms": 2.4848546656216843,
+        "max_abs_error_ms": 6.847609858141812,
+        "failure_cause": "struck the edge of bar 9 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 0.914259613066687,
+        "max_abs_error_ms": 2.070157799283212,
+        "failure_cause": "struck the edge of bar 10 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 8,
+        "on_beat_prefix": 8,
+        "timing_rmse_ms": 2.5127856691207655,
+        "max_abs_error_ms": 6.723856728219513,
+        "failure_cause": "struck the edge of bar 9 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: repeat hit on bar 10",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 3.0643791803223603,
+        "max_abs_error_ms": 8.310789758872339,
+        "failure_cause": "struck the edge of bar 10 outside its playing face — repeat hit on bar 10"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 14,
+        "on_beat_prefix": 14,
+        "timing_rmse_ms": 1.8946793682098553,
+        "max_abs_error_ms": 3.3362933565603825,
+        "failure_cause": "struck the edge of bar 15 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 10,
+        "on_beat_prefix": 10,
+        "timing_rmse_ms": 1.6860772364313075,
+        "max_abs_error_ms": 2.9189796093644915,
+        "failure_cause": "struck the edge of bar 11 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 8,
+        "on_beat_prefix": 8,
+        "timing_rmse_ms": 1.6452895819522755,
+        "max_abs_error_ms": 4.065247425545149,
+        "failure_cause": "struck the edge of bar 9 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 0.9471604970178661,
+        "max_abs_error_ms": 2.1424158985143826,
+        "failure_cause": "missed bar 10 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 1.610079389641819,
+        "max_abs_error_ms": 3.75275195535707,
+        "failure_cause": "missed bar 13 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 18,
+        "on_beat_prefix": 18,
+        "timing_rmse_ms": 3.2171395675467847,
+        "max_abs_error_ms": 5.214899352622204,
+        "failure_cause": "struck the edge of bar 19 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 1.1321183198756308,
+        "max_abs_error_ms": 2.5671086749143868,
+        "failure_cause": "missed bar 14 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 2.9752810710275472,
+        "max_abs_error_ms": 5.618892393192354,
+        "failure_cause": "missed bar 14 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 1.3730431866026978,
+        "max_abs_error_ms": 2.6897076984040424,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": true,
+        "rejection": null,
+        "notes_hit": 25,
+        "on_beat_prefix": 25,
+        "timing_rmse_ms": 2.171219603126145,
+        "max_abs_error_ms": 4.324237547312038,
+        "failure_cause": null
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 1.2004937648894096,
+        "max_abs_error_ms": 2.1337968205874525,
+        "failure_cause": "struck the edge of bar 10 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 2.431908124348597,
+        "max_abs_error_ms": 5.830580764303761,
+        "failure_cause": "missed bar 13 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 1.8227416290324086,
+        "max_abs_error_ms": 3.5080464288750335,
+        "failure_cause": "struck the edge of bar 14 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 7,
+        "on_beat_prefix": 7,
+        "timing_rmse_ms": 1.1394143521244153,
+        "max_abs_error_ms": 2.138036940307675,
+        "failure_cause": "struck the edge of bar 8 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 1.6733965968086775,
+        "max_abs_error_ms": 4.538068349858371,
+        "failure_cause": "missed bar 13 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 2.453694522332095,
+        "max_abs_error_ms": 6.344358478017398,
+        "failure_cause": "struck the edge of bar 14 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 7,
+        "on_beat_prefix": 7,
+        "timing_rmse_ms": 0.7552797054928608,
+        "max_abs_error_ms": 1.2121486660523484,
+        "failure_cause": "struck the edge of bar 8 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 7,
+        "on_beat_prefix": 7,
+        "timing_rmse_ms": 0.9367797167333349,
+        "max_abs_error_ms": 1.417599321748897,
+        "failure_cause": "missed bar 8 — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 7,
+        "on_beat_prefix": 7,
+        "timing_rmse_ms": 0.8472252549712067,
+        "max_abs_error_ms": 1.2427824977681023,
+        "failure_cause": "struck the edge of bar 8 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 19,
+        "on_beat_prefix": 19,
+        "timing_rmse_ms": 1.769136474585829,
+        "max_abs_error_ms": 3.664763056836051,
+        "failure_cause": "struck the edge of bar 20 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 3.3630270009555816,
+        "max_abs_error_ms": 8.13833058193314,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 22,
+        "on_beat_prefix": 17,
+        "timing_rmse_ms": 7.99034389773776,
+        "max_abs_error_ms": 16.80559037107976,
+        "failure_cause": "bar 18 off grid by -12.277231 ms, struck the edge of bar 23 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 12,
+        "on_beat_prefix": 12,
+        "timing_rmse_ms": 4.880030356208261,
+        "max_abs_error_ms": 9.455094933084496,
+        "failure_cause": "struck the edge of bar 13 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 9,
+        "on_beat_prefix": 9,
+        "timing_rmse_ms": 2.0327287304077775,
+        "max_abs_error_ms": 5.628429380820421,
+        "failure_cause": "struck the edge of bar 10 outside its playing face — fell below all solids"
+      },
+      {
+        "passed": false,
+        "rejection": "Catch failed: fell below all solids",
+        "notes_hit": 13,
+        "on_beat_prefix": 13,
+        "timing_rmse_ms": 1.605046236364695,
+        "max_abs_error_ms": 3.9194235058737092,
+        "failure_cause": "struck the edge of bar 14 outside its playing face — fell below all solids"
+      }
+    ]
+  }
+]

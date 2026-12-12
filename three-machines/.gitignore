@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+work/
+*.part
+*.part.mp4
+evidence/review/bench/
+evidence/review/draft/
+evidence/review/test-*.mp4

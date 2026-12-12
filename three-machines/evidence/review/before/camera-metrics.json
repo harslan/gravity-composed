@@ -1,0 +1,54 @@
+{
+  "wide": {
+    "teaser": {
+      "min_margin_fraction": [
+        0.41440318328033127,
+        0.14248570922359777
+      ],
+      "min_diameter_pixels": 12.560932355629022,
+      "median_diameter_pixels": 13.823795188006436,
+      "min_height_m": 2.0588187778217653,
+      "max_height_m": 2.579426358066513,
+      "hidden_centers": 0,
+      "largest_blocked_count_of_9": 4
+    },
+    "take": {
+      "min_margin_fraction": [
+        0.22975283250718903,
+        0.13280985303908172
+      ],
+      "min_diameter_pixels": 10.274364729379604,
+      "median_diameter_pixels": 12.597578358833216,
+      "min_height_m": 0.84,
+      "max_height_m": 3.1534796411647736,
+      "hidden_centers": 0,
+      "largest_blocked_count_of_9": 4
+    }
+  },
+  "vertical": {
+    "teaser": {
+      "min_margin_fraction": [
+        0.4627851506306613,
+        0.14248570922359777
+      ],
+      "min_diameter_pixels": 7.404633738386246,
+      "median_diameter_pixels": 8.674991338743531,
+      "min_height_m": 1.6629221038327422,
+      "max_height_m": 2.592970925822513,
+      "hidden_centers": 0,
+      "largest_blocked_count_of_9": 4
+    },
+    "take": {
+      "min_margin_fraction": [
+        0.32193219983939725,
+        0.13895570616050273
+      ],
+      "min_diameter_pixels": 6.96258932060483,
+      "median_diameter_pixels": 10.977377116542845,
+      "min_height_m": 0.47,
+      "max_height_m": 2.757594784914317,
+      "hidden_centers": 0,
+      "largest_blocked_count_of_9": 4
+    }
+  }
+}

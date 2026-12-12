@@ -1,0 +1,563 @@
+{
+  "locked_utc": "2026-12-12T11:23:03Z",
+  "source_sha256": {
+    "solution.json": "123666ae6c6b893f6d483954f645cb45f328433ec563745ea9ba4fc136fc201e",
+    "solve_machine.py": "1d1154ee26b2c60deaa9e55a32c00167e81b7ba46fa37790708783904aabb7a7",
+    "src/audio.ts": "6b5b77f381012460b7eddfd61881fb84bff838bc703318fd47e2a50ed134a694",
+    "src/gallery/studio.ts": "38194b883cb5851ba3999116a0e725b971d3339a0081b5b47b2764c21e2d3bdb",
+    "src/gallery/brass.ts": "ba604fd625443bd2e5c9401baf544e0b4056571a52eb1f136c286736324709d4",
+    "src/gallery/light.ts": "fb5bc3a11cd961dfb2858c5e4c7936d93485518cf4a9148409356fa2c13739bc",
+    "src/gallery/camera.ts": "650e7735cdf2b0fefc5860590f5099ab3cf161412db0bdaf75ee58908b42792e"
+  },
+  "time_origin": "Release from rest at t=0 in each local frame. No offsets. All solids stationary.",
+  "initial_state": {
+    "time_s": 0.0,
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "angular_velocity": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "score": {
+    "title": "Happy Birthday",
+    "key": "C major",
+    "bpm": 108,
+    "beat_duration_s": 0.5555555555555556,
+    "first_onset_after_release_s": 0.32,
+    "duration_to_pad_s": 13.61111111111111,
+    "tolerance_ms": 12.0,
+    "notes": [
+      {
+        "bar_id": 1,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.75,
+        "onset_s": 0.0
+      },
+      {
+        "bar_id": 2,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.25,
+        "onset_s": 0.4166666666666667
+      },
+      {
+        "bar_id": 3,
+        "note": "A4",
+        "midi": 69,
+        "frequency_hz": 440.0,
+        "beats_until_next": 1.0,
+        "onset_s": 0.5555555555555556
+      },
+      {
+        "bar_id": 4,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 1.0,
+        "onset_s": 1.1111111111111112
+      },
+      {
+        "bar_id": 5,
+        "note": "C5",
+        "midi": 72,
+        "frequency_hz": 523.2511306011972,
+        "beats_until_next": 1.0,
+        "onset_s": 1.6666666666666667
+      },
+      {
+        "bar_id": 6,
+        "note": "B4",
+        "midi": 71,
+        "frequency_hz": 493.8833012561241,
+        "beats_until_next": 2.0,
+        "onset_s": 2.2222222222222223
+      },
+      {
+        "bar_id": 7,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.75,
+        "onset_s": 3.3333333333333335
+      },
+      {
+        "bar_id": 8,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.25,
+        "onset_s": 3.75
+      },
+      {
+        "bar_id": 9,
+        "note": "A4",
+        "midi": 69,
+        "frequency_hz": 440.0,
+        "beats_until_next": 1.0,
+        "onset_s": 3.888888888888889
+      },
+      {
+        "bar_id": 10,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 1.0,
+        "onset_s": 4.444444444444445
+      },
+      {
+        "bar_id": 11,
+        "note": "D5",
+        "midi": 74,
+        "frequency_hz": 587.3295358348151,
+        "beats_until_next": 1.0,
+        "onset_s": 5.0
+      },
+      {
+        "bar_id": 12,
+        "note": "C5",
+        "midi": 72,
+        "frequency_hz": 523.2511306011972,
+        "beats_until_next": 2.0,
+        "onset_s": 5.555555555555555
+      },
+      {
+        "bar_id": 13,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.75,
+        "onset_s": 6.666666666666667
+      },
+      {
+        "bar_id": 14,
+        "note": "G4",
+        "midi": 67,
+        "frequency_hz": 391.99543598174927,
+        "beats_until_next": 0.25,
+        "onset_s": 7.083333333333333
+      },
+      {
+        "bar_id": 15,
+        "note": "G5",
+        "midi": 79,
+        "frequency_hz": 783.9908719634985,
+        "beats_until_next": 1.0,
+        "onset_s": 7.222222222222222
+      },
+      {
+        "bar_id": 16,
+        "note": "E5",
+        "midi": 76,
+        "frequency_hz": 659.2551138257398,
+        "beats_until_next": 1.0,
+        "onset_s": 7.777777777777778
+      },
+      {
+        "bar_id": 17,
+        "note": "C5",
+        "midi": 72,
+        "frequency_hz": 523.2511306011972,
+        "beats_until_next": 1.0,
+        "onset_s": 8.333333333333334
+      },
+      {
+        "bar_id": 18,
+        "note": "B4",
+        "midi": 71,
+        "frequency_hz": 493.8833012561241,
+        "beats_until_next": 1.0,
+        "onset_s": 8.88888888888889
+      },
+      {
+        "bar_id": 19,
+        "note": "A4",
+        "midi": 69,
+        "frequency_hz": 440.0,
+        "beats_until_next": 2.0,
+        "onset_s": 9.444444444444445
+      },
+      {
+        "bar_id": 20,
+        "note": "F5",
+        "midi": 77,
+        "frequency_hz": 698.4564628660078,
+        "beats_until_next": 0.75,
+        "onset_s": 10.555555555555555
+      },
+      {
+        "bar_id": 21,
+        "note": "F5",
+        "midi": 77,
+        "frequency_hz": 698.4564628660078,
+        "beats_until_next": 0.25,
+        "onset_s": 10.972222222222221
+      },
+      {
+        "bar_id": 22,
+        "note": "E5",
+        "midi": 76,
+        "frequency_hz": 659.2551138257398,
+        "beats_until_next": 1.0,
+        "onset_s": 11.11111111111111
+      },
+      {
+        "bar_id": 23,
+        "note": "C5",
+        "midi": 72,
+        "frequency_hz": 523.2511306011972,
+        "beats_until_next": 1.0,
+        "onset_s": 11.666666666666666
+      },
+      {
+        "bar_id": 24,
+        "note": "D5",
+        "midi": 74,
+        "frequency_hz": 587.3295358348151,
+        "beats_until_next": 1.0,
+        "onset_s": 12.222222222222221
+      },
+      {
+        "bar_id": 25,
+        "note": "C5",
+        "midi": 72,
+        "frequency_hz": 523.2511306011972,
+        "beats_until_next": 1.5,
+        "onset_s": 12.777777777777779
+      }
+    ]
+  },
+  "physics": {
+    "units": "metres, seconds, kilograms, radians. XYZ right handed, +Y upward",
+    "gravity_m_s2": [
+      0.0,
+      -9.81,
+      0.0
+    ],
+    "max_step_s": 0.0005,
+    "integrator": "classical RK4",
+    "ccd": "continuous cubic Hermite sweep against solid oriented boxes and annular cup",
+    "air_density_kg_m3": 1.225,
+    "sphere_drag_coefficient": 0.47,
+    "drag_factor_per_m": 0.0018335987261146496,
+    "drag_law": "a_drag = -k |v| v, still air",
+    "restitution": 0.78,
+    "bar_contact": "stationary, frictionless. Normal impulse only",
+    "brass_density_kg_m3": 8500.0,
+    "brass_young_modulus_Pa": 100000000000.0,
+    "tuning": "uniform free-free flexural fundamental, f = beta^2 h sqrt(E/(12 rho)) / (2 pi L^2)",
+    "beta": 4.730040744862704,
+    "pitch_factor_Hz_m2": 31.73162540735562
+  },
+  "marble": {
+    "count": 1,
+    "material": "solid steel",
+    "radius": 0.015,
+    "density_kg_m3": 7850.0,
+    "mass_kg": 0.11097676048805943,
+    "inertia_kg_m2": 9.98790844392535e-06
+  },
+  "identical_stock": [
+    {
+      "id": 1,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 2,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 3,
+      "midi": 69,
+      "frequency_hz": 440.0,
+      "length": 0.26854670072682474,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 4,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 5,
+      "midi": 72,
+      "frequency_hz": 523.2511306011972,
+      "length": 0.24625841035577312,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 6,
+      "midi": 71,
+      "frequency_hz": 493.88330125612424,
+      "length": 0.2534743325714681,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 7,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 8,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 9,
+      "midi": 69,
+      "frequency_hz": 440.0,
+      "length": 0.26854670072682474,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 10,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 11,
+      "midi": 74,
+      "frequency_hz": 587.3295358348151,
+      "length": 0.23243698781664177,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 12,
+      "midi": 72,
+      "frequency_hz": 523.2511306011972,
+      "length": 0.24625841035577312,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 13,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 14,
+      "midi": 67,
+      "frequency_hz": 391.9954359817493,
+      "length": 0.28451531853202133,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 15,
+      "midi": 79,
+      "frequency_hz": 783.9908719634985,
+      "length": 0.2011827110854429,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 16,
+      "midi": 76,
+      "frequency_hz": 659.2551138257398,
+      "length": 0.21939130211723593,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 17,
+      "midi": 72,
+      "frequency_hz": 523.2511306011972,
+      "length": 0.24625841035577312,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 18,
+      "midi": 71,
+      "frequency_hz": 493.88330125612424,
+      "length": 0.2534743325714681,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 19,
+      "midi": 69,
+      "frequency_hz": 440.0,
+      "length": 0.26854670072682474,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 20,
+      "midi": 77,
+      "frequency_hz": 698.4564628660078,
+      "length": 0.21314565761817542,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 21,
+      "midi": 77,
+      "frequency_hz": 698.4564628660078,
+      "length": 0.21314565761817542,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 22,
+      "midi": 76,
+      "frequency_hz": 659.2551138257398,
+      "length": 0.21939130211723593,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 23,
+      "midi": 72,
+      "frequency_hz": 523.2511306011972,
+      "length": 0.24625841035577312,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 24,
+      "midi": 74,
+      "frequency_hz": 587.3295358348151,
+      "length": 0.23243698781664177,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    },
+    {
+      "id": 25,
+      "midi": 72,
+      "frequency_hz": 523.2511306011972,
+      "length": 0.24625841035577312,
+      "width": 0.085,
+      "thickness": 0.009,
+      "material": "satin brass"
+    }
+  ],
+  "identical_cup": {
+    "material": "gold",
+    "axis": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "inner_radius": 0.13,
+    "depth": 0.06,
+    "wall_thickness": 0.008,
+    "base_thickness": 0.045,
+    "liner": "yielding pad with plastic normal impact",
+    "normal_restitution": 0.0,
+    "static_friction": 0.48,
+    "resisting_moment_over_normal_force_times_radius": 0.1
+  },
+  "mandatory": {
+    "verifier": "Unmodified solve_machine.verify_solution including verify, inspect_run, check_layout and independent reference_replay. Source hash above fixes every threshold.",
+    "contacts": "Exactly bars 1 through 25 once each on the prescribed finite playing faces, then one pad. Positive clearance throughout cup entry and roll to rest.",
+    "max_abs_errors_ms": {
+      "from_release": 12.0,
+      "from_first_onset": 12.0,
+      "successive_interval": 12.0,
+      "cup_entry": 12.0,
+      "cup_pad": 12.0
+    },
+    "max_rk4_step_s": 0.0005,
+    "half_step_s": 0.00025,
+    "independent": "40-digit Taylor order 18 + separate solid query and Simpson roll",
+    "max_contact_disagreement_s": 2e-08,
+    "max_contact_disagreement_m": 2e-07,
+    "max_velocity_disagreement_m_s": 2e-07,
+    "max_energy_closure_error_J": 1e-09,
+    "minimum_SAT_gap_strict_m": 1e-10,
+    "restitution_bound": 0.78,
+    "no_tangent_impulse": true
+  },
+  "additional_target": {
+    "max_note_spread_ms": 1,
+    "statistic": "max across the 25 per-note ranges, from measured times only"
+  },
+  "selection": {
+    "baseline_drop_m": 9.606002206276475,
+    "aim": "Match drop, cup, bar stock and mounting robustness. Seek contrasting XZ bearings and maximize the smallest pairwise residual among tested feasible triples.",
+    "shape": "25 corresponding 3D sphere centers at attacks. Subtract each centroid, solve orthogonal Procrustes including reflections plus least-squares uniform scale. Residual RMS divided by centered target RMS.",
+    "near_copy_if_normalized_residual_below": 0.15,
+    "control": "Translate, rotate, reflect and scale a copy of A. Its residual must be below 1e-12.",
+    "turns": "Wrapped horizontal direction changes of 24 note-to-note displacements. Compare unsigned turns and also full 3D bend angles. Exclude release and pad."
+  },
+  "robustness": {
+    "status": "Separate from nominal verification. No repairs. Reuse parent tolerance_tests with matched draws across instruments.",
+    "seed": 214,
+    "trials_per_strength": 40,
+    "xyz_mm_and_local_tilts_degrees": [
+      [
+        0.1,
+        0.01
+      ],
+      [
+        0.5,
+        0.05
+      ]
+    ]
+  }
+}

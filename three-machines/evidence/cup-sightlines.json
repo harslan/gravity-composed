@@ -1,0 +1,47 @@
+{
+  "first": [
+    {
+      "machine": "C",
+      "t_s": 13.566666666666666,
+      "obstruction": 23
+    }
+  ],
+  "views_tested": 250,
+  "top_five": [
+    {
+      "score": 16.666666666666668,
+      "final_yaw": 30,
+      "start": 13.15,
+      "end": 13.9,
+      "blocked_probes": 0
+    },
+    {
+      "score": 17.692307692307686,
+      "final_yaw": 30,
+      "start": 13.25,
+      "end": 13.9,
+      "blocked_probes": 0
+    },
+    {
+      "score": 25.555555555555554,
+      "final_yaw": 20,
+      "start": 13.15,
+      "end": 14.05,
+      "blocked_probes": 0
+    },
+    {
+      "score": 26.666666666666668,
+      "final_yaw": 60,
+      "start": 13.15,
+      "end": 13.9,
+      "blocked_probes": 0
+    },
+    {
+      "score": 34.85436893203884,
+      "final_yaw": 10,
+      "start": 13.15,
+      "end": 14.18,
+      "blocked_probes": 0
+    }
+  ]
+}

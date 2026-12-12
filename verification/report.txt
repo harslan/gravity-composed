@@ -1,0 +1,24 @@
+Solving from a steady-interval estimate…
+Checking TWIST and MOVE against their uncorrected controls…
+
+GRAVITY, COMPOSED     ·     verification passed
+  27 candidate replays   first clean run #19   8 replayed milestones
+  25/25 distinct playing faces   300 disjoint bar pairs   minimum face margin 42.500 mm
+  Timing RMSE 2.784237e-11 ms   maximum 4.796163e-11 ms   limit ±12 ms
+  Drop 9.606002206 m   first strike to pad 13.611111111 s
+  Golden cup caught and settled   entry -7.8860 ms   pad 13.931111111 s   rest 14.317009555 s from release
+  Maximum contact Δt   half step 2.842e-14 s   Decimal 1.776e-14 s
+  24 regression checks passed
+  TWIST #11 +8.00°   11/25 before repair → 25/25   RMSE 0.009760646 ms   settled   upstream bars unchanged
+  MOVE #14 (0.1, 0.05, 0.1) m   13/25 before repair → 25/25   RMSE 3.581199e-11 ms   settled   upstream bars [11, 12, 13]
+
+  25 collision callbacks rendered the 48 kHz listening copy.
+  150/150 edit audits passed. Maximum absolute note error 0.329174 ms.
+  75 twists and 75 moves. Each starts from the original machine.
+  Maximum independent contact time difference 7.88702e-13 s across edits.
+
+  Mounting errors with no repair, 40 trials per setting, seed 214
+  ±0.1 mm per coordinate with ±0.01° per tilt axis     40/40 clean runs
+  ±0.5 mm per coordinate with ±0.05° per tilt axis     5/40 clean runs
+
+  All results are numerical tests of the stated model.

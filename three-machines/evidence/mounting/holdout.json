@@ -1,0 +1,35 @@
+{
+  "seed": 20261212,
+  "layout_hashes": {
+    "A": "123666ae6c6b893f6d483954f645cb45f328433ec563745ea9ba4fc136fc201e",
+    "B": "17b5ced82bd2a49e70a89d870b14a6842a73ab000fdd45cab7cb348bcd595ed8",
+    "C": "3cd50b3979cea9a2f8918b55c59082be8833746d639191ba547f97ea62a0bf0d"
+  },
+  "results": [
+    {
+      "mm": 0.1,
+      "deg": 0.01,
+      "trials": 128,
+      "passed": {
+        "A": 121,
+        "B": 128,
+        "C": 126
+      },
+      "all_pass": 119,
+      "all_pass_within_1ms": 0
+    },
+    {
+      "mm": 0.5,
+      "deg": 0.05,
+      "trials": 128,
+      "passed": {
+        "A": 8,
+        "B": 19,
+        "C": 9
+      },
+      "all_pass": 0,
+      "all_pass_within_1ms": 0
+    }
+  ],
+  "method": "Uniform matched XYZ release and bar center errors, plus two local tilts per bar. The same normalized draws were scaled at both levels. Cup fixed and no re-solving."
+}

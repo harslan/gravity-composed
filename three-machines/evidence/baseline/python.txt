@@ -1,0 +1,14 @@
+2026-12-12T11:21:44Z
+$ python3 -B solve_machine.py --verify solution.json --history learning_log.json
+
+GRAVITY, COMPOSED     ·     verification passed
+  27 candidate replays   first clean run #19   8 replayed milestones
+  25/25 distinct playing faces   300 disjoint bar pairs   minimum face margin 42.500 mm
+  Timing RMSE 2.784237e-11 ms   maximum 4.796163e-11 ms   limit ±12 ms
+  Drop 9.606002206 m   first strike to pad 13.611111111 s
+  Golden cup caught and settled   entry -7.8860 ms   pad 13.931111111 s   rest 14.317009555 s from release
+  Maximum contact Δt   half step 2.842e-14 s   Decimal 1.776e-14 s
+  24 regression checks passed
+
+exit 0
+2026-12-12T11:21:59Z

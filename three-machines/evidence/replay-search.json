@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-12-12T12:47:49Z",
+  "ended_utc": "2026-12-12T12:56:50Z",
+  "replayed_history": false,
+  "layouts": {
+    "B": {
+      "rebuilt": "17b5ced82bd2a49e70a89d870b14a6842a73ab000fdd45cab7cb348bcd595ed8",
+      "archived": "17b5ced82bd2a49e70a89d870b14a6842a73ab000fdd45cab7cb348bcd595ed8",
+      "byte_identical": true
+    },
+    "C": {
+      "rebuilt": "3cd50b3979cea9a2f8918b55c59082be8833746d639191ba547f97ea62a0bf0d",
+      "archived": "3cd50b3979cea9a2f8918b55c59082be8833746d639191ba547f97ea62a0bf0d",
+      "byte_identical": true
+    }
+  },
+  "minimum_normalized_rms": 0.4330546850239976,
+  "timing": {
+    "max_spread_ms": 8.704148513061227e-11,
+    "at_note": 22,
+    "name": "E5",
+    "tied_notes": [
+      22
+    ],
+    "within_1ms": true
+  }
+}

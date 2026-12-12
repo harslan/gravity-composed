@@ -1,0 +1,125 @@
+{
+  "convention": "Camera angles are shared between all machines and formats. At 60 fps use a center ray and 24 at radius 14.65 mm. At 2400 Hz use a center ray and eight at 12 mm with linear interpolation of adjacent angles. Cup test concerns center rays. The padded-ray study enlarges each half extent of every bar by 1.5 mm for a separate margin check.",
+  "study": {
+    "teaser": {
+      "60Hz": [
+        {
+          "name": "A",
+          "positions": 72,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        },
+        {
+          "name": "B",
+          "positions": 72,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        },
+        {
+          "name": "C",
+          "positions": 72,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        }
+      ],
+      "2400Hz": [
+        {
+          "name": "A",
+          "positions": 2841,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 16,
+          "worst_in_one_image": 3
+        },
+        {
+          "name": "B",
+          "positions": 2841,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 36,
+          "worst_in_one_image": 3
+        },
+        {
+          "name": "C",
+          "positions": 2841,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 19,
+          "worst_in_one_image": 2
+        }
+      ]
+    },
+    "take": {
+      "60Hz": [
+        {
+          "name": "A",
+          "positions": 1032,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        },
+        {
+          "name": "B",
+          "positions": 1032,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        },
+        {
+          "name": "C",
+          "positions": 1032,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 0,
+          "worst_in_one_image": 0
+        }
+      ],
+      "2400Hz": [
+        {
+          "name": "A",
+          "positions": 41241,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 38,
+          "worst_in_one_image": 3
+        },
+        {
+          "name": "B",
+          "positions": 41241,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 50,
+          "worst_in_one_image": 3
+        },
+        {
+          "name": "C",
+          "positions": 41241,
+          "blocked_center_rays": 0,
+          "centers_within_inflated_boxes": 0,
+          "blocked_cup_rays": 0,
+          "blocked_peripheral_rays": 92,
+          "worst_in_one_image": 3
+        }
+      ]
+    }
+  }
+}

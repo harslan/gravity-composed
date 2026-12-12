@@ -1,0 +1,20 @@
+{
+  "decoded_frames": 1350,
+  "inspected_size": [
+    1280,
+    720
+  ],
+  "teaser_and_take_disk_probes": 3312,
+  "min_sphere_diameter_px": 7.936023740948323,
+  "min_lane_edge_gap_px": 66.22839951180796,
+  "weakest_disk": {
+    "frame": 662,
+    "machine": "A",
+    "peak_neutral": 249
+  },
+  "min_disk_luma_range": 49.190799999999996,
+  "glints_checked": 84,
+  "smallest_red_increase": 43.9731818181818,
+  "max_glint_latency_ms": 13.333333333374497,
+  "method": "Measured RGB at projected sphere disks, plus the change in mean red in a 22–87 mm annulus around each projected strike between the adjacent frames bracketing contact. Pixel checks complement visual review."
+}

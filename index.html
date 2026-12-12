@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#080a0f" />
+    <meta
+      name="description"
+      content="One steel marble. Twenty-five brass bars. Hear gravity play Happy Birthday, break the machine, then watch it solve itself."
+    />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <title>GRAVITY, COMPOSED.</title>
+  </head>
+  <body>
+    <main id="gallery" aria-label="Gravity, Composed">
+      <div class="room" aria-hidden="true"></div>
+      <canvas
+        id="sculpture"
+        tabindex="0"
+        aria-label="Three-dimensional marble machine. Drag to orbit. Click the marble or press Space to drop it."
+      ></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <header class="identity">
+        <h1>GRAVITY, COMPOSED.</h1>
+        <p>One marble. One song.</p>
+      </header>
+      <div class="corner left">
+        <button id="overview" class="utility" type="button" aria-label="Overview" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5" />
+          </svg>
+          <span>OVERVIEW</span>
+        </button>
+      </div>
+      <div class="corner right">
+        <button
+          class="utility"
+          id="demo"
+          type="button"
+          aria-label="Play 23-second demo"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="3.5" />
+            <path class="fill" d="m10 9 5 3-5 3Z" />
+          </svg>
+          <span>DEMO</span>
+        </button>
+        <button class="utility" id="mute" type="button" aria-label="Mute" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 9h4l5-4v14l-5-4H3Z" />
+            <path class="audible" d="M15.6 8.4a5.1 5.1 0 0 1 0 7.2m2.9-10.1a9.2 9.2 0 0 1 0 13" />
+            <path class="muted" d="m16.5 9.5 5 5m0-5-5 5" />
+          </svg>
+        </button>
+      </div>
+      <div id="tag" hidden></div>
+      <div id="release-hint" hidden>DROP</div>
+      <div id="edit-tools" hidden>
+        <div class="choice" role="group" aria-label="Edit bar">
+          <button id="prev" type="button" aria-label="Previous bar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+          </button>
+          <span id="bar-name"></span>
+          <button id="next" type="button" aria-label="Next bar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </button>
+          <div class="divider"></div>
+          <button id="twist" type="button" aria-pressed="true">Twist</button>
+          <button id="move" type="button" aria-pressed="false">Move</button>
+          <button id="deselect" type="button" aria-label="Choose another bar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" /></svg>
+          </button>
+        </div>
+        <div id="edit-hint"></div>
+      </div>
+      <div id="toast" role="status" aria-live="polite" hidden></div>
+      <footer>
+        <div class="counter" aria-label="Current drop">
+          <span>ATTEMPT <span id="attempt">–</span></span>
+          <span class="count"><span id="played">0</span> <span class="slash">/</span> 25</span>
+        </div>
+        <nav aria-label="Machine actions">
+          <button id="learn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                class="fill"
+                d="M6 4.7a.9.9 0 0 1 1.4-.8l12.3 7.3a.95.95 0 0 1 0 1.6L7.4 20.1a.9.9 0 0 1-1.4-.8Z"
+              /></svg
+            >WATCH IT LEARN
+          </button>
+          <button id="break" type="button">BREAK IT</button>
+          <button id="fix" type="button" aria-disabled="true">FIX IT</button>
+        </nav>
+      </footer>
+      <button id="story" class="utility" type="button" aria-haspopup="dialog" aria-controls="journal">
+        HOW ASTRA SOLVED IT
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
+      </button>
+      <div id="closing" aria-hidden="true"></div>
+      <noscript>Enable JavaScript to run the live WebGL2 sculpture.</noscript>
+    </main>
+    <dialog id="journal" aria-labelledby="journal-title">
+      <div class="journal-head">
+        <h2 id="journal-title">How Astra solved it</h2>
+        <button id="close" class="utility" type="button" aria-label="Close journal" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5" /></svg>
+        </button>
+      </div>
+      <div id="journal-body"></div>
+    </dialog>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does the run pass? · Three machines. One song.</title>
+<style>
+:root{color-scheme:light;--muted:#58574f;--gold:#804f16;--rule:#d2cbba;--ink:#16191f}
+*{box-sizing:border-box}
+body{background:#f7f4ec;margin:auto;color:var(--ink);font:17px/1.44 "Helvetica Neue",Arial,sans-serif}
+main{max-width:914px;margin:auto;padding:34px clamp(19px,5vw,62px)}
+header,footer,figcaption,.vote,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid var(--rule);padding:0 0 18px;font:25px/1 Georgia,serif;letter-spacing:-.045em}
+header em,h1 em{color:var(--gold)}
+code,kbd,.tag,footer{font:12px/1.45 "SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.05em;text-transform:uppercase}
+.tag{color:var(--gold)}
+h1,h2,p{margin:0}
+h1{font:normal clamp(35px,5.65vw,54px)/1.07 Georgia,serif;letter-spacing:-.047em;margin:24px 0 16px}
+h2{font:normal 29px/1.1 Georgia,serif;letter-spacing:-.03em;margin-bottom:9px}
+.lead{max-width:75ch}
+strong{font-weight:600}
+figure{margin:22px 0 16px;background:#11161c;color:#f6f0e5;padding:17px 24px 15px;border-radius:5px}
+figcaption{color:#e3e9ec;font-size:14px}
+figure b{color:#ffdc9e;font-weight:500}
+svg{display:block;width:100%;margin:6px auto 4px}
+text{font:17px/1 Menlo,Consolas,monospace;fill:#c8d3d5}
+figure .axis{font-size:13px;color:#c0c6c8;text-align:center}
+.vote{margin:22px 0 26px}
+.actions{gap:10px}
+button{color:var(--ink);font:inherit;line-height:1.2;font-weight:500;padding:13px 28px;cursor:pointer;border-radius:50px;background:transparent;border:1px solid #706957;transition:background .18s}
+button:hover,button:focus-visible,button[aria-pressed=true]{color:#fff9e9;background:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid #a96927;outline-offset:3px}
+#reset{border:0;padding:8px 10px;font-size:15px}
+.key,.revealed .sealed,.print{display:none}
+.revealed .key{display:block}
+#outcome{border-top:1px solid var(--rule);padding-top:21px}
+.reference{margin:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.reference p{margin-top:6px;font-size:16px}
+footer{border-top:1px solid var(--rule);padding-top:15px;letter-spacing:.015em;color:var(--muted)}
+a{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+.note{font-size:15px;color:var(--muted);margin:11px 0 18px}
+@media(max-width:610px){
+ main{padding-top:21px}
+ header{font-size:19px;gap:4px}
+ header .tag{font-size:10px;letter-spacing:0}
+ body{font-size:16px}
+ h1{font-size:clamp(34px,8vw,43px)}
+ h1 em{display:block;margin-top:3px}
+ .vote{flex-wrap:wrap;gap:10px;margin:18px 0}
+ .actions{width:100%;justify-content:flex-start}
+ .reference{grid-template-columns:1fr;gap:18px}
+ figure{margin:18px -7px 11px;padding:13px 10px}
+ figcaption{font-size:12px}
+ figure .axis{font-size:11px}
+ text{font-size:22px}
+ footer{align-items:flex-start;font-size:10px}
+}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+ :root{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main{padding:0;max-width:none}
+ body{font-size:11.5pt;background:white}
+ header{font-size:22px}
+ h1{margin:18px 0 12px;font-size:40px}
+ h2{font-size:26px}
+ .key,.print{display:block!important}
+ .vote,a,#status,svg .key{display:none!important}
+ svg .sealed{display:block!important}
+ figure{margin:16px 0 12px;padding:16px}
+ .reference{gap:30px;margin:16px 0}
+ .reference p{font-size:11pt}
+ .print{padding:0 0 12px}
+ #outcome{padding-top:17px}
+ footer{font-size:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>Three machines. <em>One song.</em></span><span class="tag">Classroom replay</span></header>
+<h1>The tune is right. <em>Does the run pass?</em></h1>
+<p class="lead">An early version of C played all 25 notes in order. Its largest timing error was <strong>@@max@@ ms</strong>. The marble settled inside the cup. Our rule gives each note, the crossing of the cup rim and the landing on the pad a window of <strong>±@@tol@@&nbsp;ms</strong> around its target. Both cup events use the same target.</p>
+<figure>
+  <figcaption><b>Timing error in ms</b><span>Shaded area · within tolerance</span></figcaption>
+  <svg viewBox="0 0 720 231" role="img" aria-labelledby="chartTitle">
+    <title id="chartTitle">All 25 attack times are inside the shaded window. Vote to see the cup measurements.</title>
+    @@chart@@
+  </svg>
+  <div class="axis">Attack number and cup events · Negative values mean early</div>
+</figure>
+<div class="vote">
+  <span id="status" aria-live="polite">Vote to reveal the cup measurements.</span>
+  <div class="actions" role="group" aria-label="Vote on this trial">
+    <button type="button" data-vote="Pass" aria-pressed="false">Pass</button>
+    <button type="button" data-vote="Fail" aria-pressed="false">Fail</button>
+    <button type="button" class="key" id="reset">Reset</button>
+  </div>
+</div>
+<p class="print">Fold here to hide the result. Vote first. &nbsp; □ &nbsp;Pass &nbsp;&nbsp;&nbsp; □ &nbsp;Fail</p>
+<div class="key" id="outcome">
+  <h2>The rim crossing missed by @@miss@@&nbsp;ms.</h2>
+  <p>The pad contact was @@pad@@ ms early. The marble’s center crossed the rim plane <strong>@@late@@ ms early</strong>, outside the window. An independent replay from the same solids confirmed it. A listener could hear every correct note and miss this failure.</p>
+  <div class="reference">
+    <div><span class="tag">The solver’s job</span><p>Choose fixed brass surfaces. Use gravity, drag and dissipative bounces to reach the next surface on time. Then simulate every contact and the roll to rest.</p></div>
+    <div><span class="tag">What Codex did next</span><p>Kept this failed trial, added a test for sensitivity to mounting errors and reran the search. In the three selected simulations, rim crossings came @@first@@–@@last@@ ms early, inside the limit.</p></div>
+  </div>
+  <p class="note">In @@total@@ fresh trials with up to ±0.1 mm and ±0.01° mounting errors, all three passed the original rules together @@passed@@ times. None held every three-way strike within 1 ms.</p>
+</div>
+<footer><span>Simulation · First C design · Seed 214 · Trial 5 of 40</span>
+ <span><a href="evidence/rejected-C-trial05.json">Trial data</a> &nbsp; <a href="experiment.md">Log</a></span>
+</footer>
+</main>
+<script>
+const buttons = document.querySelectorAll('[data-vote]')
+const first = buttons[0], statusText = document.querySelector('#status')
+const title = document.querySelector('#chartTitle')
+const label = title.textContent, promptText = statusText.textContent
+for (const button of buttons) button.onclick = () => {
+  if (document.body.classList.contains('revealed')) return
+  for (const other of buttons) {
+    other.setAttribute('aria-pressed',String(other === button))
+    other.setAttribute('aria-disabled','true')
+  }
+  document.body.classList.add('revealed')
+  title.textContent = 'The attack and pad errors are within limits. The rim crossing is @@late@@ ms early, outside the window.'
+  statusText.textContent = 'You chose ' + button.dataset.vote + '. The measured result was Fail.'
+}
+document.querySelector('#reset').onclick = () => {
+  document.body.classList.remove('revealed')
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed','false')
+    button.removeAttribute('aria-disabled')
+  }
+  title.textContent = label
+  statusText.textContent = promptText
+  first.focus()
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+$ node check-ui.mjs
+PASS  Pages subpath, idle silence, 21 journal entries, mute, overview and orbit
+PASS  Demo 23.41 s, 30 strikes, 150 partials, audible output and silent ending
+      Max final phrase Web Audio start interval error 1.78e-12 ms
+PASS  Eight live learning milestones — 1, 3, 9, 15, 24, 25, 25, 25
+PASS  twist on bar 11 broke at 11, locked repair, 4 solver paths, 25/25 to rest
+PASS  move on bar 14 broke at 18, locked repair, 4 solver paths, 25/25 to rest
+PASS  Unreachable MOVE retains its editor, Escape restores a playable layout
+PASS  25 mobile targets, zero runtime requests, zero console or page errors
+
+exit 0
+2026-12-12T11:24:24Z

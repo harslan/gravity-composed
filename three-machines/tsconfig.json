@@ -1,0 +1,4 @@
+{
+  "extends": "../tsconfig.json",
+  "include": ["film/*.ts","tests/*.ts","viewer/*.ts"]
+}

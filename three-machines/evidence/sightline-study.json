@@ -1,0 +1,410 @@
+[
+  {
+    "az": 40,
+    "mean": 20.28860759493671,
+    "speed": 22.43020884772058,
+    "cost": 21.620572259857852,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 40,
+    "mean": 15.671360759493671,
+    "speed": 15.000000000000107,
+    "cost": 21.902164060159954,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 38,
+    "mean": 19.653686018491285,
+    "speed": 22.49171316041192,
+    "cost": 22.29075331090783,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 36,
+    "mean": 18.691027790643187,
+    "speed": 22.43020884772058,
+    "cost": 23.411890368332283,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 34,
+    "mean": 18.787863233681158,
+    "speed": 22.43020884772058,
+    "cost": 23.465335748656386,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 34,
+    "mean": 15.378078387409598,
+    "speed": 22.107933167324383,
+    "cost": 23.746909021016116,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 36,
+    "mean": 15.242049181696135,
+    "speed": 22.107933167324383,
+    "cost": 24.09182175595681,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 42,
+    "mean": 16.449367088607595,
+    "speed": 22.491713160411706,
+    "cost": 24.293204506652778,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 30,
+    "mean": 18.107167031149512,
+    "speed": 22.430208847720632,
+    "cost": 25.393165378892718,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 30,
+    "mean": 15.22428091905517,
+    "speed": 22.10793316732449,
+    "cost": 26.305663975244663,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 28,
+    "mean": 14.905293577283018,
+    "speed": 22.107933167324383,
+    "cost": 27.91954840259792,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 40,
+    "mean": 23.44477848101266,
+    "speed": 29.461143480551932,
+    "cost": 29.0233661249993,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 38,
+    "mean": 23.60996835443038,
+    "speed": 29.905831179407798,
+    "cost": 29.62534886466679,
+    "center_blocks": 0,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 52,
+    "mean": 16.552373417721515,
+    "speed": 15.000000000000107,
+    "cost": 127.57800003630096,
+    "center_blocks": 1,
+    "max_probe_occlusion": 4
+  },
+  {
+    "az": 24,
+    "mean": 17.73169234760521,
+    "speed": 29.46114348055188,
+    "cost": 150.58282997483644,
+    "center_blocks": 1,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 26,
+    "mean": 14.210159214675356,
+    "speed": 22.107933167324383,
+    "cost": 150.883833767816,
+    "center_blocks": 1,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 22,
+    "mean": 18.26143918304825,
+    "speed": 29.905831179407798,
+    "cost": 156.4716771671431,
+    "center_blocks": 1,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 26,
+    "mean": 22.592926524820395,
+    "speed": 30.000000000000107,
+    "cost": 160.83432090655046,
+    "center_blocks": 1,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 38,
+    "mean": 15.651898734177216,
+    "speed": 15.000000000000107,
+    "cost": 164.60133260558277,
+    "center_blocks": 1,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 28,
+    "mean": 17.810964499503942,
+    "speed": 22.491713160411813,
+    "cost": 166.30287149777928,
+    "center_blocks": 1,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 44,
+    "mean": 16.005063291139237,
+    "speed": 21.02226199459345,
+    "cost": 167.55476447816653,
+    "center_blocks": 1,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 26,
+    "mean": 17.771565765326727,
+    "speed": 29.455403363973502,
+    "cost": 167.72173268349277,
+    "center_blocks": 1,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 24,
+    "mean": 14.358932817789345,
+    "speed": 22.430208847720632,
+    "cost": 172.7654339613618,
+    "center_blocks": 1,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 32,
+    "mean": 15.546591045637447,
+    "speed": 22.107933167324436,
+    "cost": 185.81519337648592,
+    "center_blocks": 1,
+    "max_probe_occlusion": 7
+  },
+  {
+    "az": 24,
+    "mean": 22.458591081782423,
+    "speed": 30.000000000000107,
+    "cost": 202.5018006041509,
+    "center_blocks": 1,
+    "max_probe_occlusion": 7
+  },
+  {
+    "az": 34,
+    "mean": 24.359493670886074,
+    "speed": 29.9996921785295,
+    "cost": 217.06106182793172,
+    "center_blocks": 1,
+    "max_probe_occlusion": 8
+  },
+  {
+    "az": 28,
+    "mean": 22.553053107098876,
+    "speed": 30.000000000000107,
+    "cost": 218.27021393403135,
+    "center_blocks": 1,
+    "max_probe_occlusion": 8
+  },
+  {
+    "az": 32,
+    "mean": 18.668242980516602,
+    "speed": 22.430208847720632,
+    "cost": 224.9536242163349,
+    "center_blocks": 1,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 30,
+    "mean": 22.404002474187486,
+    "speed": 30.000000000000107,
+    "cost": 235.61026774963784,
+    "center_blocks": 1,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 36,
+    "mean": 24.21139240506329,
+    "speed": 29.9996921785295,
+    "cost": 235.90969271788722,
+    "center_blocks": 1,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 22,
+    "mean": 21.382008803301414,
+    "speed": 30.000000000000107,
+    "cost": 285.1994693654862,
+    "center_blocks": 2,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 50,
+    "mean": 21.562183544303796,
+    "speed": 29.604739773756137,
+    "cost": 306.5640936549163,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 48,
+    "mean": 21.630537974683545,
+    "speed": 22.49171316041192,
+    "cost": 308.06606579303286,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 50,
+    "mean": 23.946044303797468,
+    "speed": 29.604739773756137,
+    "cost": 310.20488238149954,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 48,
+    "mean": 23.917563291139242,
+    "speed": 29.455403363973502,
+    "cost": 310.93063535698843,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 46,
+    "mean": 23.439082278481013,
+    "speed": 29.461143480551826,
+    "cost": 312.19600628004537,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 22,
+    "mean": 14.136780919055168,
+    "speed": 22.43020884772058,
+    "cost": 317.61322100397786,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 20,
+    "mean": 14.000072058295675,
+    "speed": 22.43020884772058,
+    "cost": 318.9991421185626,
+    "center_blocks": 2,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 50,
+    "mean": 17.229746835443038,
+    "speed": 29.604739773756137,
+    "cost": 369.2379155712624,
+    "center_blocks": 2,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 20,
+    "mean": 17.298780955200144,
+    "speed": 29.905831179407798,
+    "cost": 398.9221874828658,
+    "center_blocks": 3,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 20,
+    "mean": 21.401470828617864,
+    "speed": 30.000000000000107,
+    "cost": 405.394028122118,
+    "center_blocks": 3,
+    "max_probe_occlusion": 5
+  },
+  {
+    "az": 46,
+    "mean": 20.628006329113923,
+    "speed": 22.4996921785295,
+    "cost": 428.3850609173969,
+    "center_blocks": 3,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 44,
+    "mean": 20.525474683544303,
+    "speed": 22.491713160411813,
+    "cost": 428.83573475852876,
+    "center_blocks": 3,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 32,
+    "mean": 24.0307429805166,
+    "speed": 30.000000000000107,
+    "cost": 480.69774044145055,
+    "center_blocks": 3,
+    "max_probe_occlusion": 7
+  },
+  {
+    "az": 42,
+    "mean": 20.89240506329114,
+    "speed": 22.491713160411706,
+    "cost": 488.5647024091256,
+    "center_blocks": 3,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 48,
+    "mean": 16.238607594936706,
+    "speed": 21.02226199459345,
+    "cost": 509.9790584737514,
+    "center_blocks": 3,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 44,
+    "mean": 24.48481012658228,
+    "speed": 29.989166437402055,
+    "cost": 536.9311363716176,
+    "center_blocks": 4,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 46,
+    "mean": 16.551898734177215,
+    "speed": 20.180207954118288,
+    "cost": 591.0662469915914,
+    "center_blocks": 3,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 52,
+    "mean": 21.015822784810126,
+    "speed": 25.978054945678863,
+    "cost": 591.275498332922,
+    "center_blocks": 4,
+    "max_probe_occlusion": 6
+  },
+  {
+    "az": 42,
+    "mean": 23.23971518987342,
+    "speed": 29.461143480551932,
+    "cost": 593.6423172935631,
+    "center_blocks": 4,
+    "max_probe_occlusion": 9
+  },
+  {
+    "az": 52,
+    "mean": 23.843512658227848,
+    "speed": 28.473814479438175,
+    "cost": 596.6667345773228,
+    "center_blocks": 4,
+    "max_probe_occlusion": 6
+  }
+]

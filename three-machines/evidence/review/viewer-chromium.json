@@ -1,0 +1,308 @@
+[
+  {
+    "name": "desktop",
+    "first": {
+      "state": "false",
+      "frame": 0,
+      "view": "film",
+      "solo": "-1",
+      "note": "Opening",
+      "time": "00.00",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "hit": {
+      "state": "false",
+      "frame": 338,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 1 · G4",
+      "time": "05.63",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "start": {
+      "state": "true",
+      "frame": 638,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 11 · D5",
+      "time": "10.63",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "paused": {
+      "state": "false",
+      "frame": 651,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 11 · D5",
+      "time": "10.86",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "dragged": {
+      "state": "false",
+      "frame": 1084,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 24 · D5",
+      "time": "18.07",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "end": {
+      "state": "false",
+      "frame": 1349,
+      "view": "film",
+      "solo": "-1",
+      "note": "Settled",
+      "time": "22.50",
+      "width": 1360,
+      "height": 880,
+      "stage": {
+        "x": 105,
+        "y": 76.34375,
+        "width": 1150,
+        "height": 646,
+        "top": 76.34375,
+        "right": 1255,
+        "bottom": 722.34375,
+        "left": 105
+      },
+      "error": ""
+    },
+    "run": "full",
+    "audit": {
+      "sources": [
+        {
+          "when": 0.025,
+          "offset": 10.633333333333333,
+          "channels": 3,
+          "n": 1080000,
+          "sampleRate": 48000
+        },
+        {
+          "when": 0.8196666666666667,
+          "offset": 0,
+          "channels": 3,
+          "n": 1080000,
+          "sampleRate": 48000
+        }
+      ],
+      "monitoredFrames": 977,
+      "backwards": 0
+    },
+    "errors": [],
+    "external": [],
+    "sha256": "5e075a89762f20674a50062231f103d04f930f905410814f5c68d4354566d55e"
+  },
+  {
+    "name": "phone",
+    "first": {
+      "state": "false",
+      "frame": 0,
+      "view": "film",
+      "solo": "-1",
+      "note": "Opening",
+      "time": "00.00",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "hit": {
+      "state": "false",
+      "frame": 338,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 1 · G4",
+      "time": "05.63",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "start": {
+      "state": "true",
+      "frame": 638,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 11 · D5",
+      "time": "10.63",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "paused": {
+      "state": "false",
+      "frame": 655,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 11 · D5",
+      "time": "10.92",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "dragged": {
+      "state": "false",
+      "frame": 1101,
+      "view": "film",
+      "solo": "-1",
+      "note": "Note 24 · D5",
+      "time": "18.35",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "end": {
+      "state": "false",
+      "frame": 1349,
+      "view": "film",
+      "solo": "-1",
+      "note": "Settled",
+      "time": "22.50",
+      "width": 375,
+      "height": 812,
+      "stage": {
+        "x": 18.0625,
+        "y": 67.515625,
+        "width": 338.875,
+        "height": 604,
+        "top": 67.515625,
+        "right": 356.9375,
+        "bottom": 671.515625,
+        "left": 18.0625
+      },
+      "error": ""
+    },
+    "run": "full",
+    "audit": {
+      "sources": [
+        {
+          "when": 0.030333333333333334,
+          "offset": 10.633333333333333,
+          "channels": 3,
+          "n": 1080000,
+          "sampleRate": 48000
+        },
+        {
+          "when": 2.5316666666666667,
+          "offset": 0,
+          "channels": 3,
+          "n": 1080000,
+          "sampleRate": 48000
+        }
+      ],
+      "monitoredFrames": 1089,
+      "backwards": 0
+    },
+    "errors": [],
+    "external": [],
+    "sha256": "5e075a89762f20674a50062231f103d04f930f905410814f5c68d4354566d55e"
+  }
+]

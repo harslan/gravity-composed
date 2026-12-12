@@ -1,0 +1,5 @@
+# Tested on Python 3.11.6, Intel macOS
+numpy==2.3.5
+scipy==1.16.2
+numba==0.62.1
+Pillow==12.2.0

@@ -1,0 +1,505 @@
+{
+  "protocol_sha256": "96c8ba4c0ae6f81fba9544c3960784bf7a6b4f09524d2804cd05773c2cf72367",
+  "machines": {
+    "A": {
+      "sha256": "123666ae6c6b893f6d483954f645cb45f328433ec563745ea9ba4fc136fc201e",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "midi_from_length": [
+        67,
+        67,
+        69,
+        67,
+        72,
+        71,
+        67,
+        67,
+        69,
+        67,
+        74,
+        72,
+        67,
+        67,
+        79,
+        76,
+        72,
+        71,
+        69,
+        77,
+        77,
+        76,
+        72,
+        74,
+        72
+      ],
+      "faces": 25,
+      "unintended": 0,
+      "retained": true,
+      "notes_hit": 25,
+      "timing_rmse_ms": 2.7842374797107086e-11,
+      "max_abs_error_ms": 4.796163466380676e-11,
+      "max_interval_error_ms": 1.0436096431476471e-11,
+      "drop_height_m": 9.606002206276475,
+      "flight_to_pad_s": 13.931111111111152,
+      "music_duration_s": 13.611111111111152,
+      "entry_error_ms": -7.886002245912849,
+      "pad_error_ms": 4.085620730620576e-11,
+      "min_edge_margin_m": 0.04249999999979263,
+      "min_incident_normal_speed_m_s": 1.5742704175869657,
+      "rk4_steps": 27880,
+      "cup_caught": true,
+      "settled_at_s": 14.317009554812179,
+      "cup_clearance_m": 0.08492228771546581,
+      "energy_J": {
+        "gravity": 10.457881889779344,
+        "airborne_drag": 0.12363341097239394,
+        "bar_impacts": 8.495054991192513,
+        "pad_impact": 1.833512842596068,
+        "rolling": 0.005680645018369776,
+        "max_impact_law_residual": 6.8833827526759706e-15
+      },
+      "bar_pairs_checked": 300,
+      "min_bar_separating_gap_m": 0.1811539543093789,
+      "half_step": {
+        "max_contact_time_difference_s": 2.842170943040401e-14,
+        "max_contact_position_difference_m": 1.5481832180455998e-13,
+        "max_velocity_difference_m_s": 1.5752147971774626e-13,
+        "max_rest_position_difference_m": 8.116028363727766e-14
+      },
+      "independent": {
+        "method": "40-digit Decimal Taylor order 18",
+        "substeps": 27881,
+        "timing_rmse_ms": 1.9499878318093033e-11,
+        "max_contact_time_difference_s": 1.7763568394002505e-14,
+        "max_contact_position_difference_m": 1.9555126734163826e-13,
+        "max_velocity_difference_m_s": 8.203054252396157e-14,
+        "max_rest_position_difference_m": 2.037114057639248e-13
+      },
+      "solids_xyz_m": [
+        2.9789108714110313,
+        9.681002206276474,
+        3.0718060895066692
+      ],
+      "min_pass_gap_excluding_75ms_sides": {
+        "bar": 3,
+        "t_s": 0.950555555555555,
+        "since_strike_s": 0.07499999999999996,
+        "sampled_gap_m": 0.08826788920374555,
+        "lower_bound_m": 0.08483455469938322
+      },
+      "quarter_step": {
+        "max_contact_time_difference_s": 3.375077994860476e-14,
+        "max_contact_position_difference_m": 3.115139409317945e-13,
+        "max_velocity_difference_m_s": 1.5949427749175306e-13,
+        "max_rest_position_difference_m": 3.1351963529300377e-13
+      },
+      "taylor_convergence": {
+        "max_contact_time_difference_s": 0.0,
+        "max_contact_position_difference_m": 0.0,
+        "max_velocity_difference_m_s": 0.0,
+        "max_rest_position_difference_m": 0.0
+      },
+      "mean_abs_heading_change_deg": 20.130434782608578,
+      "max_abs_heading_change_deg": 48.99999999999858,
+      "net_horizontal_turn_deg": 462.99999999999727,
+      "mean_3D_bend_deg": 65.28550811933795,
+      "horizontal_path_m": 9.779131058607188
+    },
+    "B": {
+      "sha256": "17b5ced82bd2a49e70a89d870b14a6842a73ab000fdd45cab7cb348bcd595ed8",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "midi_from_length": [
+        67,
+        67,
+        69,
+        67,
+        72,
+        71,
+        67,
+        67,
+        69,
+        67,
+        74,
+        72,
+        67,
+        67,
+        79,
+        76,
+        72,
+        71,
+        69,
+        77,
+        77,
+        76,
+        72,
+        74,
+        72
+      ],
+      "faces": 25,
+      "unintended": 0,
+      "retained": true,
+      "notes_hit": 25,
+      "timing_rmse_ms": 1.7279079729367858e-11,
+      "max_abs_error_ms": 4.440892098500626e-11,
+      "max_interval_error_ms": 1.715294573045867e-11,
+      "drop_height_m": 9.606002206276623,
+      "flight_to_pad_s": 13.931111111111122,
+      "music_duration_s": 13.611111111111121,
+      "entry_error_ms": -8.082675589486499,
+      "pad_error_ms": 1.0658141036401503e-11,
+      "min_edge_margin_m": 0.042499999999904794,
+      "min_incident_normal_speed_m_s": 1.528459114643861,
+      "rk4_steps": 27880,
+      "cup_caught": true,
+      "settled_at_s": 14.317041283835284,
+      "cup_clearance_m": 0.08481767718882935,
+      "energy_J": {
+        "gravity": 10.457881889779504,
+        "airborne_drag": 0.13265092453297958,
+        "bar_impacts": 8.572884335109892,
+        "pad_impact": 1.7466650508561163,
+        "rolling": 0.005681579280512621,
+        "max_impact_law_residual": 8.881784197001252e-15
+      },
+      "bar_pairs_checked": 300,
+      "min_bar_separating_gap_m": 0.20303529346550292,
+      "half_step": {
+        "max_contact_time_difference_s": 3.9968028886505635e-14,
+        "max_contact_position_difference_m": 3.03748944343048e-13,
+        "max_velocity_difference_m_s": 1.8194604419531934e-13,
+        "max_rest_position_difference_m": 3.1792573415480466e-13
+      },
+      "independent": {
+        "method": "40-digit Decimal Taylor order 18",
+        "substeps": 27881,
+        "timing_rmse_ms": 2.315035176794037e-11,
+        "max_contact_time_difference_s": 2.842170943040401e-14,
+        "max_contact_position_difference_m": 1.9571119048759082e-13,
+        "max_velocity_difference_m_s": 1.506003107710864e-13,
+        "max_rest_position_difference_m": 2.0059567246059328e-13
+      },
+      "solids_xyz_m": [
+        3.7253544784738812,
+        9.681002206276624,
+        3.6361241729013503
+      ],
+      "min_pass_gap_excluding_75ms_sides": {
+        "bar": 25,
+        "t_s": 13.621277777777797,
+        "since_strike_s": 0.5235000000000003,
+        "sampled_gap_m": 0.09934608773880338,
+        "lower_bound_m": 0.09591275323444103
+      },
+      "quarter_step": {
+        "max_contact_time_difference_s": 8.348877145181177e-14,
+        "max_contact_position_difference_m": 4.35495676638634e-13,
+        "max_velocity_difference_m_s": 5.165406311463066e-13,
+        "max_rest_position_difference_m": 4.57866528275159e-13
+      },
+      "taylor_convergence": {
+        "max_contact_time_difference_s": 0.0,
+        "max_contact_position_difference_m": 0.0,
+        "max_velocity_difference_m_s": 0.0,
+        "max_rest_position_difference_m": 0.0
+      },
+      "mean_abs_heading_change_deg": 24.952430422940832,
+      "max_abs_heading_change_deg": 132.87956843078837,
+      "net_horizontal_turn_deg": -223.33524826590315,
+      "mean_3D_bend_deg": 59.95641912540694,
+      "horizontal_path_m": 13.936121341990775
+    },
+    "C": {
+      "sha256": "3cd50b3979cea9a2f8918b55c59082be8833746d639191ba547f97ea62a0bf0d",
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "midi_from_length": [
+        67,
+        67,
+        69,
+        67,
+        72,
+        71,
+        67,
+        67,
+        69,
+        67,
+        74,
+        72,
+        67,
+        67,
+        79,
+        76,
+        72,
+        71,
+        69,
+        77,
+        77,
+        76,
+        72,
+        74,
+        72
+      ],
+      "faces": 25,
+      "unintended": 0,
+      "retained": true,
+      "notes_hit": 25,
+      "timing_rmse_ms": 1.9258897717746414e-11,
+      "max_abs_error_ms": 4.263256414560601e-11,
+      "max_interval_error_ms": 1.4432899320127035e-11,
+      "drop_height_m": 9.60600220627647,
+      "flight_to_pad_s": 13.931111111111072,
+      "music_duration_s": 13.611111111111072,
+      "entry_error_ms": -7.747431599828047,
+      "pad_error_ms": -3.907985046680551e-11,
+      "min_edge_margin_m": 0.042499999999880085,
+      "min_incident_normal_speed_m_s": 1.6775707078317872,
+      "rk4_steps": 27880,
+      "cup_caught": true,
+      "settled_at_s": 14.31698446688814,
+      "cup_clearance_m": 0.08499635954049337,
+      "energy_J": {
+        "gravity": 10.457881889779337,
+        "airborne_drag": 0.12323055812728709,
+        "bar_impacts": 8.430255768449452,
+        "pad_impact": 1.8987156568445869,
+        "rolling": 0.005679906358012462,
+        "max_impact_law_residual": 6.8833827526759706e-15
+      },
+      "bar_pairs_checked": 300,
+      "min_bar_separating_gap_m": 0.12834308806833072,
+      "half_step": {
+        "max_contact_time_difference_s": 1.8118839761882555e-13,
+        "max_contact_position_difference_m": 3.5831506176735533e-13,
+        "max_velocity_difference_m_s": 3.206030764467157e-13,
+        "max_rest_position_difference_m": 3.764800336476355e-13
+      },
+      "independent": {
+        "method": "40-digit Decimal Taylor order 18",
+        "substeps": 27881,
+        "timing_rmse_ms": 9.756858243082727e-12,
+        "max_contact_time_difference_s": 3.730349362740526e-14,
+        "max_contact_position_difference_m": 1.1123747721185218e-13,
+        "max_velocity_difference_m_s": 1.6037741535419518e-13,
+        "max_rest_position_difference_m": 9.298118064258239e-14
+      },
+      "solids_xyz_m": [
+        2.730665238789297,
+        9.681002206276471,
+        3.449904879788606
+      ],
+      "min_pass_gap_excluding_75ms_sides": {
+        "bar": 25,
+        "t_s": 13.568777777777747,
+        "since_strike_s": 0.4710000000000001,
+        "sampled_gap_m": 0.09090799896100853,
+        "lower_bound_m": 0.0874746644566462
+      },
+      "quarter_step": {
+        "max_contact_time_difference_s": 5.1514348342607263e-14,
+        "max_contact_position_difference_m": 1.0295521391379363e-13,
+        "max_velocity_difference_m_s": 1.3837749810828578e-13,
+        "max_rest_position_difference_m": 7.07219269700711e-14
+      },
+      "taylor_convergence": {
+        "max_contact_time_difference_s": 0.0,
+        "max_contact_position_difference_m": 0.0,
+        "max_velocity_difference_m_s": 0.0,
+        "max_rest_position_difference_m": 0.0
+      },
+      "mean_abs_heading_change_deg": 39.20899724429681,
+      "max_abs_heading_change_deg": 113.01817231313593,
+      "net_horizontal_turn_deg": 261.8145633758305,
+      "mean_3D_bend_deg": 71.64604491314466,
+      "horizontal_path_m": 12.832262566973021
+    }
+  },
+  "timing": {
+    "max_spread_ms": 8.704148513061227e-11,
+    "at_note": 22,
+    "name": "E5",
+    "tied_notes": [
+      22
+    ],
+    "within_1ms": true
+  },
+  "independent_timing": {
+    "max_spread_ms": 6.927791673660977e-11,
+    "at_note": 21,
+    "name": "F5",
+    "tied_notes": [
+      21,
+      22
+    ],
+    "within_1ms": true
+  },
+  "pairs": {
+    "AB": {
+      "normalized_rms": 0.4346398515379625,
+      "scale": 0.9614804041830031,
+      "orthogonal": [
+        [
+          0.2026958448373363,
+          0.09619901847910031,
+          0.9745050760921341
+        ],
+        [
+          0.031171141085823716,
+          0.9940247568358728,
+          -0.10460947739469156
+        ],
+        [
+          0.978745500346789,
+          -0.0515803416142285,
+          -0.19848605469874528
+        ]
+      ],
+      "reflected": true,
+      "translation": [
+        -2.5398263942693964,
+        -0.20916894431819077,
+        -1.8478849787533873
+      ],
+      "rms_m": 1.360400520221909,
+      "unsigned_turn_rms_deg": 32.455836525036666,
+      "bend_rms_deg": 14.483522837460306
+    },
+    "AC": {
+      "normalized_rms": 0.4330546850239976,
+      "scale": 0.88623794681834,
+      "orthogonal": [
+        [
+          0.1943719319314232,
+          0.35732999084860656,
+          0.9135287788118013
+        ],
+        [
+          0.10102382202888543,
+          0.9190462924747831,
+          -0.38098307005827936
+        ],
+        [
+          0.9757119141734011,
+          -0.166340584129341,
+          -0.14253796200166233
+        ]
+      ],
+      "reflected": true,
+      "translation": [
+        0.028376078172897,
+        -0.6399987572107428,
+        -0.5485102914523068
+      ],
+      "rms_m": 1.248308609288154,
+      "unsigned_turn_rms_deg": 41.54125118921712,
+      "bend_rms_deg": 28.56928848441881
+    },
+    "BC": {
+      "normalized_rms": 0.46012274256416547,
+      "scale": 0.8176815112504833,
+      "orthogonal": [
+        [
+          -0.24562468340400553,
+          -0.26275576592292826,
+          -0.933074446320838
+        ],
+        [
+          0.042748447857574735,
+          0.9586900180780724,
+          -0.28122236654155724
+        ],
+        [
+          -0.9684219561267965,
+          0.10896263906367677,
+          0.2242455310141729
+        ]
+      ],
+      "reflected": true,
+      "translation": [
+        -0.7285729517430767,
+        -1.07587232515796,
+        -1.0744502478992188
+      ],
+      "rms_m": 1.3263340652700613,
+      "unsigned_turn_rms_deg": 30.724545875898276,
+      "bend_rms_deg": 27.700814794235605
+    }
+  },
+  "minimum_normalized_rms": 0.4330546850239976,
+  "control_residual": 4.1391341217991213e-16
+}

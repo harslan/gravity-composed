@@ -1,0 +1,260 @@
+{
+  "agreement": {
+    "max_contact_time_difference_s": 0.0,
+    "max_contact_position_difference_m": 9.930136612989092e-16,
+    "max_velocity_difference_m_s": 0.0,
+    "max_rest_position_difference_m": 0.0
+  },
+  "axes": [
+    {
+      "bar": 1,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 0.08700334891992674,
+      "final_width_sigma_mm": 0.08700334891992674,
+      "ellipse_mm": [
+        0.0816496580927726,
+        0.08700334891992674
+      ]
+    },
+    {
+      "bar": 2,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 0.19267170215149865,
+      "final_width_sigma_mm": 0.19267170215149865,
+      "ellipse_mm": [
+        0.19208270822183057,
+        0.23491464966984815
+      ]
+    },
+    {
+      "bar": 3,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 0.1811312249631413,
+      "final_width_sigma_mm": 0.1811312249631413,
+      "ellipse_mm": [
+        0.14462604405458043,
+        0.31046733650492564
+      ]
+    },
+    {
+      "bar": 4,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 0.47821580390933865,
+      "final_width_sigma_mm": 0.47821580390933865,
+      "ellipse_mm": [
+        0.45136696716444,
+        0.6733994990179933
+      ]
+    },
+    {
+      "bar": 5,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 1.0568922542211023,
+      "final_width_sigma_mm": 1.0568922542211023,
+      "ellipse_mm": [
+        0.9733970283030081,
+        1.1632962940648832
+      ]
+    },
+    {
+      "bar": 6,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 1.6217506025590667,
+      "final_width_sigma_mm": 1.6217506025590667,
+      "ellipse_mm": [
+        1.4979492803981644,
+        1.6758376600061498
+      ]
+    },
+    {
+      "bar": 7,
+      "twist_rad": 1.568450918116839,
+      "initial_width_sigma_mm": 3.582857367636737,
+      "final_width_sigma_mm": 2.733685017921804,
+      "ellipse_mm": [
+        2.733685017921804,
+        3.5828614853314296
+      ]
+    },
+    {
+      "bar": 8,
+      "twist_rad": 1.4289377011234663,
+      "initial_width_sigma_mm": 4.9828717592195435,
+      "final_width_sigma_mm": 3.287825119078007,
+      "ellipse_mm": [
+        3.287825119078007,
+        5.011482853570469
+      ]
+    },
+    {
+      "bar": 9,
+      "twist_rad": 1.5261125010915508,
+      "initial_width_sigma_mm": 5.77323561843369,
+      "final_width_sigma_mm": 3.4726546160873846,
+      "ellipse_mm": [
+        3.4726546160873846,
+        5.776917565781359
+      ]
+    },
+    {
+      "bar": 10,
+      "twist_rad": 1.4574685427320597,
+      "initial_width_sigma_mm": 5.680798288719177,
+      "final_width_sigma_mm": 4.088285021485707,
+      "ellipse_mm": [
+        4.088285021485707,
+        5.698508491239638
+      ]
+    },
+    {
+      "bar": 11,
+      "twist_rad": -1.510836137478588,
+      "initial_width_sigma_mm": 6.253533180623884,
+      "final_width_sigma_mm": 4.405209920506468,
+      "ellipse_mm": [
+        4.405209920506468,
+        6.259207310538739
+      ]
+    },
+    {
+      "bar": 12,
+      "twist_rad": -1.1417393974632288,
+      "initial_width_sigma_mm": 6.818954499022977,
+      "final_width_sigma_mm": 4.607301974697587,
+      "ellipse_mm": [
+        4.607301974697587,
+        7.196321227641001
+      ]
+    },
+    {
+      "bar": 13,
+      "twist_rad": 0.0,
+      "initial_width_sigma_mm": 5.2796598883157655,
+      "final_width_sigma_mm": 5.2796598883157655,
+      "ellipse_mm": [
+        5.279157192788136,
+        9.439600271858097
+      ]
+    },
+    {
+      "bar": 14,
+      "twist_rad": 0.6588323773211759,
+      "initial_width_sigma_mm": 7.915019997590299,
+      "final_width_sigma_mm": 5.818476045660232,
+      "ellipse_mm": [
+        5.818476045660232,
+        10.520476768083096
+      ]
+    },
+    {
+      "bar": 15,
+      "twist_rad": -0.8875237448818063,
+      "initial_width_sigma_mm": 9.318730448026601,
+      "final_width_sigma_mm": 5.896669522371646,
+      "ellipse_mm": [
+        5.896669522371646,
+        11.015729460270535
+      ]
+    },
+    {
+      "bar": 16,
+      "twist_rad": -1.0630448379521535,
+      "initial_width_sigma_mm": 10.339090552549825,
+      "final_width_sigma_mm": 6.683639894919473,
+      "ellipse_mm": [
+        6.683639894919473,
+        11.23216010464253
+      ]
+    },
+    {
+      "bar": 17,
+      "twist_rad": -1.2385059429771927,
+      "initial_width_sigma_mm": 11.209505455486912,
+      "final_width_sigma_mm": 7.678967064977909,
+      "ellipse_mm": [
+        7.678967064977909,
+        11.558301228672743
+      ]
+    },
+    {
+      "bar": 18,
+      "twist_rad": -1.407292907816037,
+      "initial_width_sigma_mm": 11.696219405545511,
+      "final_width_sigma_mm": 8.79458625190464,
+      "ellipse_mm": [
+        8.79458625190464,
+        11.765194101059361
+      ]
+    },
+    {
+      "bar": 19,
+      "twist_rad": 1.1830261112422438,
+      "initial_width_sigma_mm": 11.75374289158663,
+      "final_width_sigma_mm": 9.993510013268061,
+      "ellipse_mm": [
+        9.993510013268061,
+        12.022347523066786
+      ]
+    },
+    {
+      "bar": 20,
+      "twist_rad": 1.46381776040257,
+      "initial_width_sigma_mm": 13.838239722697894,
+      "final_width_sigma_mm": 12.44421815671389,
+      "ellipse_mm": [
+        12.44421815671389,
+        13.853497848230338
+      ]
+    },
+    {
+      "bar": 21,
+      "twist_rad": -1.209561644286143,
+      "initial_width_sigma_mm": 14.963355708995618,
+      "final_width_sigma_mm": 12.92239063844759,
+      "ellipse_mm": [
+        12.92239063844759,
+        15.232401368572122
+      ]
+    },
+    {
+      "bar": 22,
+      "twist_rad": 1.4694726727421412,
+      "initial_width_sigma_mm": 15.982634906655507,
+      "final_width_sigma_mm": 12.55840511713123,
+      "ellipse_mm": [
+        12.55840511713123,
+        16.01420870539797
+      ]
+    },
+    {
+      "bar": 23,
+      "twist_rad": 1.559453224909423,
+      "initial_width_sigma_mm": 17.350218623188365,
+      "final_width_sigma_mm": 10.74946184722269,
+      "ellipse_mm": [
+        10.74946184722269,
+        17.350906407834056
+      ]
+    },
+    {
+      "bar": 24,
+      "twist_rad": 0.7429424202408423,
+      "initial_width_sigma_mm": 14.188179408442274,
+      "final_width_sigma_mm": 9.022885564339791,
+      "ellipse_mm": [
+        9.022885564339791,
+        18.531510061510435
+      ]
+    },
+    {
+      "bar": 25,
+      "twist_rad": 0.847507055177374,
+      "initial_width_sigma_mm": 16.35322993643088,
+      "final_width_sigma_mm": 8.362386834188351,
+      "ellipse_mm": [
+        8.362386834188351,
+        20.52759726611336
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does the run pass? · Three machines. One song.</title>
+<style>
+:root{color-scheme:light;--muted:#58574f;--gold:#804f16;--rule:#d2cbba;--ink:#16191f}
+*{box-sizing:border-box}
+body{background:#f7f4ec;margin:auto;color:var(--ink);font:17px/1.44 "Helvetica Neue",Arial,sans-serif}
+main{max-width:914px;margin:auto;padding:34px clamp(19px,5vw,62px)}
+header,footer,figcaption,.vote,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid var(--rule);padding:0 0 18px;font:25px/1 Georgia,serif;letter-spacing:-.045em}
+header em,h1 em{color:var(--gold)}
+code,kbd,.tag,footer{font:12px/1.45 "SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.05em;text-transform:uppercase}
+.tag{color:var(--gold)}
+h1,h2,p{margin:0}
+h1{font:normal clamp(35px,5.65vw,54px)/1.07 Georgia,serif;letter-spacing:-.047em;margin:24px 0 16px}
+h2{font:normal 29px/1.1 Georgia,serif;letter-spacing:-.03em;margin-bottom:9px}
+.lead{max-width:75ch}
+strong{font-weight:600}
+figure{margin:22px 0 16px;background:#11161c;color:#f6f0e5;padding:17px 24px 15px;border-radius:5px}
+figcaption{color:#e3e9ec;font-size:14px}
+figure b{color:#ffdc9e;font-weight:500}
+svg{display:block;width:100%;margin:6px auto 4px}
+text{font:17px/1 Menlo,Consolas,monospace;fill:#c8d3d5}
+figure .axis{font-size:13px;color:#c0c6c8;text-align:center}
+.vote{margin:22px 0 26px}
+.actions{gap:10px}
+button{color:var(--ink);font:inherit;line-height:1.2;font-weight:500;padding:13px 28px;cursor:pointer;border-radius:50px;background:transparent;border:1px solid #706957;transition:background .18s}
+button:hover,button:focus-visible,button[aria-pressed=true]{color:#fff9e9;background:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid #a96927;outline-offset:3px}
+#reset{border:0;padding:8px 10px;font-size:15px}
+.key,.revealed .sealed,.print{display:none}
+.revealed .key{display:block}
+#outcome{border-top:1px solid var(--rule);padding-top:21px}
+.reference{margin:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.reference p{margin-top:6px;font-size:16px}
+footer{border-top:1px solid var(--rule);padding-top:15px;letter-spacing:.015em;color:var(--muted)}
+a{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+.note{font-size:15px;color:var(--muted);margin:11px 0 18px}
+@media(max-width:610px){
+ main{padding-top:21px}
+ header{font-size:19px;gap:4px}
+ header .tag{font-size:10px;letter-spacing:0}
+ body{font-size:16px}
+ h1{font-size:clamp(34px,8vw,43px)}
+ h1 em{display:block;margin-top:3px}
+ .vote{flex-wrap:wrap;gap:10px;margin:18px 0}
+ .actions{width:100%;justify-content:flex-start}
+ .reference{grid-template-columns:1fr;gap:18px}
+ figure{margin:18px -7px 11px;padding:13px 10px}
+ figcaption{font-size:12px}
+ figure .axis{font-size:11px}
+ text{font-size:22px}
+ footer{align-items:flex-start;font-size:10px}
+}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+ :root{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main{padding:0;max-width:none}
+ body{font-size:11.5pt;background:white}
+ header{font-size:22px}
+ h1{margin:18px 0 12px;font-size:40px}
+ h2{font-size:26px}
+ .key,.print{display:block!important}
+ .vote,a,#status,svg .key{display:none!important}
+ svg .sealed{display:block!important}
+ figure{margin:16px 0 12px;padding:16px}
+ .reference{gap:30px;margin:16px 0}
+ .reference p{font-size:11pt}
+ .print{padding:0 0 12px}
+ #outcome{padding-top:17px}
+ footer{font-size:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>Three machines. <em>One song.</em></span><span class="tag">Classroom replay</span></header>
+<h1>The tune is right. <em>Does the run pass?</em></h1>
+<p class="lead">An early version of C played all 25 notes in order. Its largest timing error was <strong>4.195 ms</strong>. The marble settled inside the cup. Our rule gives each note, the crossing of the cup rim and the landing on the pad a window of <strong>±12&nbsp;ms</strong> around its target. Both cup events use the same target.</p>
+<figure>
+  <figcaption><b>Timing error in ms</b><span>Shaded area · within tolerance</span></figcaption>
+  <svg viewBox="0 0 720 231" role="img" aria-labelledby="chartTitle">
+    <title id="chartTitle">All 25 attack times are inside the shaded window. Vote to see the cup measurements.</title>
+    <rect x="48" y="44.199999999999996" width="660" height="123.60000000000001" fill="#222b30"/><path d="M48 44.199999999999996H708" stroke="#708089" stroke-dasharray="2 4"/><text x="39" y="49.199999999999996" text-anchor="end">+12</text><path d="M48 106.0H708" stroke="#708089" stroke-dasharray="700 4"/><text x="39" y="111.0" text-anchor="end">0</text><path d="M48 167.8H708" stroke="#708089" stroke-dasharray="2 4"/><text x="39" y="172.8" text-anchor="end">-12</text><path d="M564 22V199" stroke="#67727c"/><text x="64" y="221" text-anchor="middle">1</text><text x="144" y="221" text-anchor="middle">5</text><text x="244" y="221" text-anchor="middle">10</text><text x="344" y="221" text-anchor="middle">15</text><text x="444" y="221" text-anchor="middle">20</text><text x="544" y="221" text-anchor="middle">25</text><polyline points="64,106.09540522306663 84,105.36964653416327 104,106.01987266199382 124,106.28536939002272 144,107.06513123668243 164,107.54709753165831 184,107.67653231971312 204,107.74501343584666 224,106.95849714788407 244,105.9621718306361 264,105.89348328982817 284,106.66513008074334 304,107.27359923801178 324,107.68722906755056 344,109.26005106578116 364,109.51926532939753 384,109.18235668296447 404,108.66443268986106 424,107.6139753825997 444,107.05451254197631 464,116.89331805041374 484,123.88559029581913 504,123.25886795194826 524,122.94577351300283 544,127.60535149775838" stroke="#cca563" stroke-width="2.4" fill="none"/><circle cx="64" cy="106.09540522306663" r="4.6" fill="#ffdc9e"><title>Attack 1, -0.019 ms</title></circle><circle cx="84" cy="105.36964653416327" r="4.6" fill="#ffdc9e"><title>Attack 2, +0.122 ms</title></circle><circle cx="104" cy="106.01987266199382" r="4.6" fill="#ffdc9e"><title>Attack 3, -0.004 ms</title></circle><circle cx="124" cy="106.28536939002272" r="4.6" fill="#ffdc9e"><title>Attack 4, -0.055 ms</title></circle><circle cx="144" cy="107.06513123668243" r="4.6" fill="#ffdc9e"><title>Attack 5, -0.207 ms</title></circle><circle cx="164" cy="107.54709753165831" r="4.6" fill="#ffdc9e"><title>Attack 6, -0.300 ms</title></circle><circle cx="184" cy="107.67653231971312" r="4.6" fill="#ffdc9e"><title>Attack 7, -0.326 ms</title></circle><circle cx="204" cy="107.74501343584666" r="4.6" fill="#ffdc9e"><title>Attack 8, -0.339 ms</title></circle><circle cx="224" cy="106.95849714788407" r="4.6" fill="#ffdc9e"><title>Attack 9, -0.186 ms</title></circle><circle cx="244" cy="105.9621718306361" r="4.6" fill="#ffdc9e"><title>Attack 10, +0.007 ms</title></circle><circle cx="264" cy="105.89348328982817" r="4.6" fill="#ffdc9e"><title>Attack 11, +0.021 ms</title></circle><circle cx="284" cy="106.66513008074334" r="4.6" fill="#ffdc9e"><title>Attack 12, -0.129 ms</title></circle><circle cx="304" cy="107.27359923801178" r="4.6" fill="#ffdc9e"><title>Attack 13, -0.247 ms</title></circle><circle cx="324" cy="107.68722906755056" r="4.6" fill="#ffdc9e"><title>Attack 14, -0.328 ms</title></circle><circle cx="344" cy="109.26005106578116" r="4.6" fill="#ffdc9e"><title>Attack 15, -0.633 ms</title></circle><circle cx="364" cy="109.51926532939753" r="4.6" fill="#ffdc9e"><title>Attack 16, -0.683 ms</title></circle><circle cx="384" cy="109.18235668296447" r="4.6" fill="#ffdc9e"><title>Attack 17, -0.618 ms</title></circle><circle cx="404" cy="108.66443268986106" r="4.6" fill="#ffdc9e"><title>Attack 18, -0.517 ms</title></circle><circle cx="424" cy="107.6139753825997" r="4.6" fill="#ffdc9e"><title>Attack 19, -0.313 ms</title></circle><circle cx="444" cy="107.05451254197631" r="4.6" fill="#ffdc9e"><title>Attack 20, -0.205 ms</title></circle><circle cx="464" cy="116.89331805041374" r="4.6" fill="#ffdc9e"><title>Attack 21, -2.115 ms</title></circle><circle cx="484" cy="123.88559029581913" r="4.6" fill="#ffdc9e"><title>Attack 22, -3.473 ms</title></circle><circle cx="504" cy="123.25886795194826" r="4.6" fill="#ffdc9e"><title>Attack 23, -3.351 ms</title></circle><circle cx="524" cy="122.94577351300283" r="4.6" fill="#ffdc9e"><title>Attack 24, -3.290 ms</title></circle><circle cx="544" cy="127.60535149775838" r="4.6" fill="#ffdc9e"><title>Attack 25, -4.195 ms</title></circle><g class="sealed"><text x="637" y="115" text-anchor="middle" style="font-size:36px">?</text></g><text text-anchor="middle" x="602" y="221">Rim</text><g class="key"><path d="M602 106V172.92754531224335" stroke="#ff866d" stroke-width="1.5"/><circle cx="602" cy="172.92754531224335" r="6.3" fill="#ff866d"><title>Rim, -12.996 ms</title></circle></g><text text-anchor="middle" x="674" y="221">Pad</text><g class="key"><path d="M674 106V132.2700885796366" stroke="#f4efe1" stroke-width="1.5"/><circle cx="674" cy="132.2700885796366" r="6.3" fill="#f4efe1"><title>Pad, -5.101 ms</title></circle></g>
+  </svg>
+  <div class="axis">Attack number and cup events · Negative values mean early</div>
+</figure>
+<div class="vote">
+  <span id="status" aria-live="polite">Vote to reveal the cup measurements.</span>
+  <div class="actions" role="group" aria-label="Vote on this trial">
+    <button type="button" data-vote="Pass" aria-pressed="false">Pass</button>
+    <button type="button" data-vote="Fail" aria-pressed="false">Fail</button>
+    <button type="button" class="key" id="reset">Reset</button>
+  </div>
+</div>
+<p class="print">Fold here to hide the result. Vote first. &nbsp; □ &nbsp;Pass &nbsp;&nbsp;&nbsp; □ &nbsp;Fail</p>
+<div class="key" id="outcome">
+  <h2>The rim crossing missed by 0.996&nbsp;ms.</h2>
+  <p>The pad contact was 5.101 ms early. The marble’s center crossed the rim plane <strong>12.996 ms early</strong>, outside the window. An independent replay from the same solids confirmed it. A listener could hear every correct note and miss this failure.</p>
+  <div class="reference">
+    <div><span class="tag">The solver’s job</span><p>Choose fixed brass surfaces. Use gravity, drag and dissipative bounces to reach the next surface on time. Then simulate every contact and the roll to rest.</p></div>
+    <div><span class="tag">What Codex did next</span><p>Kept this failed trial, added a test for sensitivity to mounting errors and reran the search. In the three selected simulations, rim crossings came 7.75–8.08 ms early, inside the limit.</p></div>
+  </div>
+  <p class="note">In 128 fresh trials with up to ±0.1 mm and ±0.01° mounting errors, all three passed the original rules together 119 times. None held every three-way strike within 1 ms.</p>
+</div>
+<footer><span>Simulation · First C design · Seed 214 · Trial 5 of 40</span>
+ <span><a href="evidence/rejected-C-trial05.json">Trial data</a> &nbsp; <a href="experiment.md">Log</a></span>
+</footer>
+</main>
+<script>
+const buttons = document.querySelectorAll('[data-vote]')
+const first = buttons[0], statusText = document.querySelector('#status')
+const title = document.querySelector('#chartTitle')
+const label = title.textContent, promptText = statusText.textContent
+for (const button of buttons) button.onclick = () => {
+  if (document.body.classList.contains('revealed')) return
+  for (const other of buttons) {
+    other.setAttribute('aria-pressed',String(other === button))
+    other.setAttribute('aria-disabled','true')
+  }
+  document.body.classList.add('revealed')
+  title.textContent = 'The attack and pad errors are within limits. The rim crossing is 12.996 ms early, outside the window.'
+  statusText.textContent = 'You chose ' + button.dataset.vote + '. The measured result was Fail.'
+}
+document.querySelector('#reset').onclick = () => {
+  document.body.classList.remove('revealed')
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed','false')
+    button.removeAttribute('aria-disabled')
+  }
+  title.textContent = label
+  statusText.textContent = promptText
+  first.focus()
+}
+</script>
+</body>
+</html>

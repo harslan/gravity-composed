@@ -1,0 +1,45 @@
+{
+  "method": "DOP853 flights between contacts independently discovered by the Decimal verifier. Roll to a zero-speed event. Compare projected centers with Three.js exposure logs in output pixels. Covers the teaser and the full take through the end card. This checks render coordinates. Separate MP4 disk tests inspect decoded pixels.",
+  "control": "Synthetic comparison only. Same camera, simulation evaluated 1/60 s later, median discrepancy for frame times below 13.93 s from release.",
+  "integration": {
+    "A": {
+      "max_endpoint_m": 1.243759521053382e-14,
+      "rest_s": 1.7763568394002505e-15,
+      "rest_m": 0.0
+    },
+    "B": {
+      "max_endpoint_m": 4.490767220271172e-15,
+      "rest_s": 1.7763568394002505e-15,
+      "rest_m": 0.0
+    },
+    "C": {
+      "max_endpoint_m": 4.490917320283589e-15,
+      "rest_s": 0.0,
+      "rest_m": 6.938893903907228e-18
+    }
+  },
+  "formats": {
+    "wide": {
+      "projections": 3312,
+      "sha256": "8d6fd30fc4da8d7c70b8a0f75d5392f97234b29676572dbf0eb19cb853012fe7",
+      "max_center_error_px": 2.3178345783883972e-10,
+      "max_diameter_error_px": 7.105427357601002e-15,
+      "synthetic_one_frame_ahead_median_px": {
+        "A": 14.16068626323274,
+        "B": 14.929263311997158,
+        "C": 15.198405254263086
+      }
+    },
+    "vertical": {
+      "projections": 3312,
+      "sha256": "b5b60c366dd4b36ce0b989ecf71c8f02f4266d52bebad6c7c7fe1aa045a64999",
+      "max_center_error_px": 2.1433985268051283e-10,
+      "max_diameter_error_px": 7.105427357601002e-15,
+      "synthetic_one_frame_ahead_median_px": {
+        "A": 15.014962903228238,
+        "B": 15.774431342094225,
+        "C": 16.072034944530227
+      }
+    }
+  }
+}
